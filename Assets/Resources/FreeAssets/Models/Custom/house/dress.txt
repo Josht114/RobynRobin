@@ -1,0 +1,30 @@
+fill|Living Room/Sofa Seat|house_living_room_sofa_seat|5|2|12
+fill|Living Room/Sofa Back|house_living_room_sofa_back|1|4|12
+fill|Living Room/Sofa Arm|house_living_room_sofa_arm|6|3|1
+fill|Living Room/Cushion|house_living_room_cushion|2.6|0.5|2.6
+fill|Living Room/Pouffe|house_living_room_pouffe|2.2|1.2|2.2
+fill|Living Room/Wall Shelf|house_living_room_wall_shelf|1.6|0.25|2
+fill|Living Room/Coffee Table|house_living_room_coffee_table|4|0.2|6
+fill|Living Room/Side Table|house_living_room_side_table|2|0.2|2
+fill|Living Room/Table Leg|house_living_room_table_leg|0.3|1.4|0.3
+fill|Living Room/Book|house_living_room_book|2|0.3|1.4
+fill|Living Room/Mug|house_living_room_mug|1|0.9|1
+fill|Living Room/Lampshade|house_living_room_lampshade|2.4|0.7|2.4
+fill|Living Room/TV Unit|house_living_room_tv_unit|8|1.4|2
+fill|Living Room/TV|house_living_room_tv|5|3.2|0.4
+fill|Living Room/Plant Pot|house_living_room_plant_pot|2|2|2
+fill|Bookcase/Bookcase|house_bookcase_bookcase|5|7.9|3
+hide|Bookcase/Shelf Edge
+hide|Bookcase/Book
+fill|Kitchen/Kitchen Table|house_kitchen_kitchen_table|6|0.2|6
+fill|Kitchen/Table Leg|house_kitchen_table_leg|0.3|2.8|0.3
+fill|Kitchen/Fruit Bowl|house_kitchen_fruit_bowl|1.8|0.4|1.8
+fill|Kitchen/Chair Seat|house_kitchen_chair_seat|2|0.2|2
+fill|Kitchen/Chair Leg|house_kitchen_chair_leg|0.2|1.2|0.2
+fill|Kitchen/Chair Back|house_kitchen_chair_back|0.2|2.4|2
+fill|Kitchen/Stool|house_kitchen_stool|1.6|2.4|1.6
+fill|Kitchen/Counter|house_kitchen_counter|4|3.6|20
+hide|Kitchen/Cupboard Door Line
+fill|Kitchen/Toaster|house_kitchen_toaster|1.6|0.8|1.2
+fill|Kitchen/Fridge Door|house_kitchen_fridge_door|0.2|7|6
+fill|Toy Train/Toy Train|house_toy_train_toy_train|2.4|0.9|1.6

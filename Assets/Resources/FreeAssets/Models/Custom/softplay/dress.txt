@@ -1,0 +1,15 @@
+fill|Play Frame/Deck|softplay_play_frame_deck|4|0.3|4
+fill|Play Frame/Post|softplay_play_frame_post|0.5|2.1|0.5
+fill|Play Frame/Rail|softplay_play_frame_rail|4|0.7|0.2
+fill|Play Frame/Rope Bridge|softplay_play_frame_rope_bridge|4|0.2|1.4
+fill|Play Frame/Foam Step|softplay_play_frame_foam_step|1.6|1.6|1.6
+fill|Play Frame/Pillar|softplay_play_frame_pillar|1.4|6.2|1.4
+fill|Play Frame/Slide|softplay_play_frame_slide|1.6|0.2|9.13
+fill|Foam Shapes/Foam Ramp|softplay_foam_shapes_foam_ramp|3|0.6|4.77
+fill|Foam Shapes/Foam Block|softplay_foam_shapes_foam_block|3|2|3
+fill|Foam Shapes/Foam Pillar|softplay_foam_shapes_foam_pillar|1.8|3.2|1.8
+fill|Foam Shapes/Soft Drum|softplay_foam_shapes_soft_drum|2.4|1|2.4
+fill|Trampolines/Trampoline Frame|softplay_trampolines_trampoline_frame|2.7|0.45|2.7
+fill|Trampolines/Lift|softplay_trampolines_lift|2|0.3|2
+fill|Trampolines/High Shelf|softplay_trampolines_high_shelf|3|0.3|3
+fill|Ball Pit/Rim|softplay_ball_pit_rim|8.6|0.8|0.6

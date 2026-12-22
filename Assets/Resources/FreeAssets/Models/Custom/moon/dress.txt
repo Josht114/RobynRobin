@@ -1,0 +1,12 @@
+fill|Moon/Edge Rock|moon_moon_edge_rock|6|2.5|3
+fill|Moon/Crater Rim|moon_moon_crater_rim|1.8|0.9|1.2
+fill|Moon/Moon Rock|moon_moon_moon_rock|2.4|1.5|2.2
+fill|Moon/Rock Lump|moon_moon_rock_lump|1.2|0.5|1
+fill|Floating Rock/Floating Rock|moon_floating_rock_floating_rock|2|0.6|2
+fill|Moon/Lander Base|moon_moon_lander_base|3.4|1.6|3.4
+fill|Moon/Lander Cabin|moon_moon_lander_cabin|2.4|1.8|2.4
+fill|Moon/Rocket Body|moon_moon_rocket_body|4|11|4
+fill|Moon/Gantry Platform|moon_moon_gantry_platform|3|0.25|2.2
+fill|Moon/Gantry Arm|moon_moon_gantry_arm|2.8|0.25|1.4
+fill|Moon/Launch Pad|moon_moon_launch_pad|10|0.6|10
+fill|Moon/Control Box|moon_moon_control_box|1.6|1.2|1.2

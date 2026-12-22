@@ -1,0 +1,17 @@
+fill|Bedroom/Toy Block|kidsroom_bedroom_toy_block|1.4|1.4|1.4
+fill|Bedroom/Castle Wall|kidsroom_bedroom_castle_wall|6|3|1.2
+fill|Bedroom/Castle Tower|kidsroom_bedroom_castle_tower|2.8|4.6|2.8
+fill|Bedroom/Bunk Post|kidsroom_bedroom_bunk_post|0.35|7.2|0.35
+fill|Bedroom/Bottom Bunk|kidsroom_bedroom_bottom_bunk|4|1.2|8
+fill|Bedroom/Top Bunk|kidsroom_bedroom_top_bunk|4|0.4|8
+fill|Bedroom/Bottom Duvet|kidsroom_bedroom_bottom_duvet|3.8|0.5|7.8
+fill|Bedroom/Top Duvet|kidsroom_bedroom_top_duvet|3.8|0.5|7.8
+fill|Bedroom/Pillow|kidsroom_bedroom_pillow|2.4|0.5|1.2
+fill|Bedroom/Ladder Rung|kidsroom_bedroom_ladder_rung|1.4|0.2|0.8
+fill|Bedroom/Shelf|kidsroom_bedroom_shelf|1.6|0.2|6
+fill|Toy Train/Engine|kidsroom_toy_train_engine|2|1.3|1.6
+fill|Toy Train/Carriage|kidsroom_toy_train_carriage|2.4|1|1.6
+fill|Toy Train/Carriage 2|kidsroom_toy_train_carriage_2|2.4|1|1.6
+fill|Bedroom/Jack Box|kidsroom_bedroom_jack_box|1.8|1.6|1.8
+fill|Bedroom/Toy Box|kidsroom_bedroom_toy_box|4|2.2|2.6
+fill|Bedroom/Bedside Table|kidsroom_bedroom_bedside_table|2|2.4|2

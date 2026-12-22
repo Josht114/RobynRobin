@@ -1,0 +1,27 @@
+# Made again by Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]serSettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+*.csproj
+*.sln
+*.slnx
+*.pidb
+*.booproj
+*.user
+.vs/
+
+# Original downloads, backups and pictures: not needed to open or play the game
+/Downloads/
+/Backups/
+/Comparison/
+/Screenshots/
+*.blend1
+__pycache__/

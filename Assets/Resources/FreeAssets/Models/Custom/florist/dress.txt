@@ -1,0 +1,11 @@
+fill|Shop/Giant Pot|florist_shop_giant_pot|4.4|2|4.4
+hide|Shop/Pot Rim
+fill|Shop/Crate|florist_shop_crate|1.4|1.1|1.4
+fill|Shop/Sunflower Head|florist_shop_sunflower_head|2.2|0.3|2.2
+fill|Shop/Flower Stand|florist_shop_flower_stand|0.9|0.9|12
+fill|Hanging Basket/Basket|florist_hanging_basket_basket|1.8|0.5|1.8
+fill|Shop/Counter|florist_shop_counter|12|3|2
+fill|Shop/Stool|florist_shop_stool|1.4|1.6|1.4
+fill|Shop/Vase|florist_shop_vase|0.9|2.5|0.9
+fill|Shop/Watering Can|florist_shop_watering_can|2.4|2|2.4
+fill|Shop/Bucket|florist_shop_bucket|1.4|1|1.4

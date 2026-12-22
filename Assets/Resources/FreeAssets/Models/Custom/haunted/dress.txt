@@ -1,0 +1,15 @@
+fill|Staircase/Step|haunted_staircase_step|3|0.5|1
+fill|Balcony/Pillar|haunted_balcony_pillar|0.8|4.5|0.8
+fill|Furniture/Table Top|haunted_furniture_table_top|8|0.2|3
+fill|Furniture/Table Leg|haunted_furniture_table_leg|0.25|1.2|0.25
+fill|Furniture/Piano|haunted_furniture_piano|4|1.6|2.5
+fill|Furniture/Grandfather Clock|haunted_furniture_grandfather_clock|1.4|6|1.2
+hide|Furniture/Clock Face
+fill|Furniture/Armchair Seat|haunted_furniture_armchair_seat|2|1|2
+fill|Furniture/Armchair Back|haunted_furniture_armchair_back|2|2|0.3
+fill|Furniture/Cauldron|haunted_furniture_cauldron|2.2|1.2|2.2
+fill|Floating Things/Floating Frame|haunted_floating_things_floating_frame|2|0.3|1.6
+fill|Floating Things/Candle Shelf|haunted_floating_things_candle_shelf|2|0.3|2
+fill|Floating Things/Chandelier|haunted_floating_things_chandelier|4.4|0.6|4.4
+fill|Pumpkins/Bouncy Pumpkin|haunted_pumpkins_bouncy_pumpkin|2.4|1.3|2.4
+fill|Pumpkins/Little Pumpkin|haunted_pumpkins_little_pumpkin|0.9|0.7|0.9

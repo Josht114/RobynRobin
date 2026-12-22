@@ -1,0 +1,19 @@
+fill|Bedroom/Bed|upstairs_bedroom_bed|7|2.6|11
+hide|Bedroom/Duvet
+fill|Bedroom/Headboard|upstairs_bedroom_headboard|7|5|0.5
+fill|Bedroom/Pillow|upstairs_bedroom_pillow|2.4|0.6|1.2
+fill|Bedroom/Wall Shelf|upstairs_bedroom_wall_shelf|4|0.3|1
+fill|Bedroom/Wardrobe|upstairs_bedroom_wardrobe|5|9|3
+hide|Bedroom/Wardrobe Door
+fill|Bedroom/Toy Box|upstairs_bedroom_toy_box|1.8|1.4|1.8
+fill|Bedroom/Chest of Drawers|upstairs_bedroom_chest_of_drawers|4|4|4
+hide|Bedroom/Drawer
+fill|Bedroom/Lampshade|upstairs_bedroom_lampshade|1.8|0.6|1.8
+fill|Bedroom/Toy Block|upstairs_bedroom_toy_block|1.2|1.2|1.2
+fill|Bedroom/Desk|upstairs_bedroom_desk|4|0.2|2.5
+fill|Bedroom/Desk Leg|upstairs_bedroom_desk_leg|0.2|3|0.2
+fill|Bedroom/Chair Seat|upstairs_bedroom_chair_seat|1.6|0.2|1.6
+fill|Bedroom/Chair Leg|upstairs_bedroom_chair_leg|0.15|1.4|0.15
+fill|Bedroom/Chair Back|upstairs_bedroom_chair_back|0.15|1.8|1.6
+fill|Bedroom/Shelf|upstairs_bedroom_shelf|1.6|0.3|3
+fill|Bedroom/Toy Car|upstairs_bedroom_toy_car|1.6|0.8|2.4

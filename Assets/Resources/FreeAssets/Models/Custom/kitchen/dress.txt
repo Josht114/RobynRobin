@@ -1,0 +1,22 @@
+fill|Kitchen/Cupboards|kitchen_kitchen_cupboards|30|4|4
+hide|Kitchen/Cupboard Door
+hide|Kitchen/Handle
+fill|Kitchen/Wall Cupboards|kitchen_kitchen_wall_cupboards|7|3|3
+fill|Kitchen/Biscuit Tin|kitchen_kitchen_biscuit_tin|2|1.5|2
+fill|Kitchen/Flour Bag|kitchen_kitchen_flour_bag|1.6|3|1.4
+fill|Kitchen/Pan|kitchen_kitchen_pan|1.8|0.7|1.8
+fill|Kitchen/Kettle|kitchen_kitchen_kettle|1.8|1.6|1.8
+fill|Kitchen/Mixer Base|kitchen_kitchen_mixer_base|1.4|1|1.6
+fill|Kitchen/Mixer Arm|kitchen_kitchen_mixer_arm|1|0.8|2.2
+fill|Kitchen/Mixer Bowl|kitchen_kitchen_mixer_bowl|1.6|0.9|1.6
+fill|Kitchen/Table Top|kitchen_kitchen_table_top|10|0.3|6
+fill|Kitchen/Chair Seat|kitchen_kitchen_chair_seat|2.2|0.25|2.2
+fill|Kitchen/Chair Back|kitchen_kitchen_chair_back|2.2|3.4|0.2
+fill|Kitchen/Chair Legs|kitchen_kitchen_chair_legs|1.8|2.5|1.8
+fill|Kitchen/Cake|kitchen_kitchen_cake|2.2|1|2.2
+hide|Kitchen/Icing
+fill|Kitchen/Dresser Base|kitchen_kitchen_dresser_base|3|4|8
+fill|Kitchen/Dresser Top|kitchen_kitchen_dresser_top|1.4|6|8
+fill|Kitchen/Shelf|kitchen_kitchen_shelf|1.2|0.15|8
+fill|Kitchen/Pedal Bin|kitchen_kitchen_pedal_bin|2|2.5|2
+fill|Kitchen/Kitchen Stool|kitchen_kitchen_kitchen_stool|1.8|3.8|1.8

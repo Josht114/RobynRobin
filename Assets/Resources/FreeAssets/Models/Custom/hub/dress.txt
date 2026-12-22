@@ -1,0 +1,11 @@
+fill|Meadow/Hedge|hub_meadow_hedge|4.2|2.4|1.6
+fill|Meadow/Fountain|hub_meadow_fountain|4|0.6|4
+fill|Meadow/Fountain Pillar|hub_meadow_fountain_pillar|0.6|1.2|0.6
+fill|Meadow/Fountain Top|hub_meadow_fountain_top|1.4|0.2|1.4
+fill|Post|hub_post|0.5|4|0.8
+fill|Lintel|hub_lintel|3.6|0.6|0.9
+fill|Step|hub_step|3.6|0.2|1.6
+fill|Back|hub_back|2.6|4|0.3
+fill|Wardrobe Corner/Wardrobe|hub_wardrobe_corner_wardrobe|3|3.6|1.2
+hide|Wardrobe Corner/Wardrobe Door
+fill|Wardrobe Corner/Plinth|hub_wardrobe_corner_plinth|1.4|1|1.4

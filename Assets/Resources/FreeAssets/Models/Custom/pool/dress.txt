@@ -1,0 +1,9 @@
+fill|Stands and Slide/Seat|pool_stands_and_slide_seat|0.6|0.16|0.7
+fill|Stands and Slide/Slide Tower|pool_stands_and_slide_slide_tower|4|7.5|4
+fill|Diving/Diving Board|pool_diving_diving_board|3.5|0.15|0.9
+fill|Diving/Step|pool_diving_step|2|3.2|1
+fill|Poolside/Swim Ring|pool_poolside_swim_ring|2|0.3|2
+fill|Poolside/Lilo|pool_poolside_lilo|1.4|0.3|3
+fill|Poolside/Sun Lounger|pool_poolside_sun_lounger|1.2|0.6|3
+fill|Poolside/Umbrella|pool_poolside_umbrella|2.6|0.15|2.6
+fill|Poolside/Plant Pot|pool_poolside_plant_pot|1.2|1|1.2

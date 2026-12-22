@@ -1,0 +1,15 @@
+fill|Ground/Stepping Stone|woods_ground_stepping_stone|1.6|1|1.6
+fill|Ground/Log Bridge|woods_ground_log_bridge|1.2|7|1.2
+fill|Ground/Raft|woods_ground_raft|2|0.4|1.6
+fill|Great Tree/Trunk|woods_great_tree_trunk|2.4|16|2.4
+fill|Great Tree/Stump|woods_great_tree_stump|1.4|1.2|1.4
+fill|Great Tree/Branch|woods_great_tree_branch|2.2|0.3|1.2
+fill|Great Tree/High Branch|woods_great_tree_high_branch|1.4|0.3|1.4
+fill|Great Tree/Treehouse Floor|woods_great_tree_treehouse_floor|4|0.3|5
+fill|Great Tree/Treehouse Roof|woods_great_tree_treehouse_roof|5.6|0.15|2.9
+fill|Great Tree/Leaves|woods_great_tree_leaves|9|9|9
+fill|Stumps and Rocks/Tree Stump|woods_stumps_and_rocks_tree_stump|1.8|0.8|1.8
+hide|Stumps and Rocks/Stump Top
+fill|Stumps and Rocks/Tall Rock|woods_stumps_and_rocks_tall_rock|2.4|4.5|2.4
+fill|Stumps and Rocks/Fallen Log|woods_stumps_and_rocks_fallen_log|1.4|0.8|9.03
+fill|Stumps and Rocks/Mossy Ledge|woods_stumps_and_rocks_mossy_ledge|4|3.5|4

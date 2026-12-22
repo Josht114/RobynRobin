@@ -1,0 +1,16 @@
+fill|Office/Desk|office_office_desk|5|0.2|3
+fill|Office/Desk Side|office_office_desk_side|0.2|2.6|2.8
+fill|Office/Monitor|office_office_monitor|2.2|1.4|0.15
+fill|Swivel Chair/Chair Base|office_swivel_chair_chair_base|1.8|0.15|1.8
+fill|Swivel Chair/Chair Seat|office_swivel_chair_chair_seat|1.8|0.2|1.8
+fill|Swivel Chair/Chair Back|office_swivel_chair_chair_back|1.6|1.6|0.2
+fill|Office/Printer Cabinet|office_office_printer_cabinet|2.4|3.2|2
+fill|Office/Printer|office_office_printer|2.4|1|2
+fill|Office/Ring Binder|office_office_ring_binder|1.6|0.8|1.2
+fill|Office/Box File|office_office_box_file|1.6|1.4|1
+fill|Office/Bookshelf|office_office_bookshelf|6|8.5|3
+hide|Office/Book
+fill|Office/Filing Cabinet|office_office_filing_cabinet|2|3|2
+fill|Office/Water Cooler|office_office_water_cooler|1.4|2.4|1.4
+fill|Office/Photocopier|office_office_photocopier|3|2.5|2
+fill|Office/Plant Pot|office_office_plant_pot|1.6|1.6|1.6

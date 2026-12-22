@@ -1,0 +1,14 @@
+fill|Classroom/Desk|school_classroom_desk|3|0.2|2
+fill|Classroom/Chair Seat|school_classroom_chair_seat|1.6|0.2|1.6
+fill|Classroom/Chair Back|school_classroom_chair_back|1.6|1.8|0.15
+fill|Classroom/Pencil Bridge|school_classroom_pencil_bridge|4.2|0.2|0.5
+fill|Classroom/Ruler Bridge|school_classroom_ruler_bridge|4.2|0.1|0.8
+fill|Classroom/Paper Aeroplane|school_classroom_paper_aeroplane|1.6|0.1|2
+hide|Paper Aeroplane/Fold
+fill|Classroom/Teacher's Desk|school_classroom_teacher_s_desk|7|0.2|3
+fill|Classroom/Book Pile|school_classroom_book_pile|1.4|0.5|1.4
+fill|Classroom/Chalk Ledge|school_classroom_chalk_ledge|16|0.2|0.8
+fill|Classroom/Tall Cupboard|school_classroom_tall_cupboard|4.2|8.5|6
+hide|Classroom/Cupboard Door
+fill|Classroom/Lockers|school_classroom_lockers|2|7|16
+hide|Classroom/Locker Vent

@@ -1,0 +1,45 @@
+fill|Big Top/Tent Wall|circus_big_top_tent_wall|8.12|12|0.4
+fill|Big Top/Curtain|circus_big_top_curtain|5.6|6|0.3
+fill|Circus Ring/Ring Curb|circus_circus_ring_ring_curb|2.05|0.45|0.7
+fill|Podium Low|circus_podium_low|4.8|1.2|4.8
+fill|Podium Middle|circus_podium_middle|3.2|1.2|3.2
+fill|Podium Top|circus_podium_top|1.8|1.2|1.8
+fill|Star Podium|circus_star_podium|3.6|5|3.6
+fill|Acrobat Stand|circus_acrobat_stand|2.8|4.8|2.8
+fill|Tub|circus_tub|2.2|1.4|2.2
+fill|Tall Tub|circus_tall_tub|1.9|2.8|1.9
+fill|High Wire/Wire Mast|circus_high_wire_wire_mast|0.8|14.5|0.8
+fill|High Wire/Wire Platform|circus_high_wire_wire_platform|3.6|0.3|3.6
+fill|High Wire/Climbing Board|circus_high_wire_climbing_board|2.2|0.3|1.2
+fill|High Wire/Climbing Board Side|circus_high_wire_climbing_board_side|1.2|0.3|2.2
+fill|High Wire/Tightrope|circus_high_wire_tightrope|14.8|0.2|0.7
+fill|High Wire/Safety Net|circus_high_wire_safety_net|14|0.15|5
+fill|High Wire/Net Post|circus_high_wire_net_post|0.24|1.9|0.24
+fill|Trampoline Frame|circus_trampoline_frame|2.7|0.45|2.7
+fill|Trapeze/Trapeze Bar|circus_trapeze_trapeze_bar|2.2|0.25|1.4
+fill|Elephant/Elephant Body|circus_elephant_elephant_body|4.6|3.2|3
+fill|Elephant/Elephant Head|circus_elephant_elephant_head|2.2|2.2|2.2
+hide|Elephant/Trunk
+hide|Elephant/Tusk
+hide|Elephant/Elephant Eye
+fill|Elephant/Elephant Ear|circus_elephant_elephant_ear|0.3|1.9|1.6
+hide|Elephant/Ear Inside
+fill|Elephant/Elephant Leg|circus_elephant_elephant_leg|1|1.6|1
+fill|Elephant/Saddle|circus_elephant_saddle|2.2|0.2|1.8
+fill|Elephant/Peanut Bucket|circus_elephant_peanut_bucket|1.1|0.8|1.1
+fill|Carousel/Carousel Base|circus_carousel_carousel_base|8.4|0.4|8.4
+fill|Carousel/Carousel Column|circus_carousel_carousel_column|1.8|4.3|1.8
+fill|Carousel/Carousel Roof|circus_carousel_carousel_roof|8.4|0.3|8.4
+fill|Carousel Horse/Horse Body|circus_carousel_horse_horse_body|0.9|0.7|1.7
+hide|Carousel Horse/Horse Neck
+hide|Carousel Horse/Horse Head
+hide|Carousel Horse/Horse Tail
+hide|Carousel Horse/Horse Leg
+fill|Sideshow/Striker Tower|circus_sideshow_striker_tower|1.3|8|0.4
+fill|Sideshow/Striker Pad|circus_sideshow_striker_pad|1.7|0.25|1.7
+fill|Sideshow/Striker Bell|circus_sideshow_striker_bell|1.1|0.9|1.1
+fill|Sideshow/Popcorn Cart|circus_sideshow_popcorn_cart|2.4|1.5|1.4
+fill|Sideshow/Popcorn Case|circus_sideshow_popcorn_case|2.2|1.2|1.2
+fill|Sideshow/Popcorn Roof|circus_sideshow_popcorn_roof|2.6|0.2|1.8
+fill|Sideshow/Crate|circus_sideshow_crate|1.4|1.4|1.4
+fill|Audience Stands/Stand Row|circus_audience_stands_stand_row|16|1.6|1.4

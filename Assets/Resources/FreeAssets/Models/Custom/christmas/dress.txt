@@ -1,0 +1,7 @@
+fill|Christmas Tree/Tree Tier|christmas_christmas_tree_tree_tier|10|1.5|10
+fill|Cottage/Cottage|christmas_cottage_cottage|6|3.5|5
+fill|Cottage/Roof|christmas_cottage_roof|5.6|0.3|4.08
+fill|Cottage/Chimney|christmas_cottage_chimney|0.8|2|0.8
+fill|Village/Lamp Post|christmas_village_lamp_post|0.24|3.5|0.24
+fill|Village/Flying Sleigh|christmas_village_flying_sleigh|2|0.4|2.4
+fill|Village/Jingle Bell|christmas_village_jingle_bell|1|1.1|1
