@@ -150,5 +150,6 @@ public static class Hats
                 Make.Cyl("Band", Vector3.zero, 0.122f, 0.04f, new Color(0.4f, 0.85f, 0.3f), g, false);
                 break;
         }
+        if (Look.New) CustomDress.Hat(g, hat);
     }
 }

@@ -20,6 +20,21 @@ Every level is built in code from boxes, cylinders and balls. The New look ([Loo
 
 ---
 
+## Where things stand
+
+**All 16 levels and the hub have been reworked in the Garden's style and checked in the game (22 December 2026).** The tables below are the original wish list, kept for sizes and rules. The Classic look and the original Kenney models are still there.
+
+| What | Made by | Lives in |
+|---|---|---|
+| Each level's own models, posters, signs and screens | `level_models.py` (with `level_kit.py`, `level_parts.py`, `level_parts2.py`, `level_table.py`) | `Models/Custom/<level>/` and its `dress.txt` |
+| Replacements for the 163 borrowed Kenney models | `level_props.py` (with `props_nature.py`, `props_things.py`) | `Models/Custom/Props/` (used first; the Kenney original is the fallback) |
+| Robin, polar bear, hats, enemies, sweets, balloon, cannon, nest | `level_people.py` (with `people.py`) | `Models/Custom/shared/` and its `dress.txt` |
+| Textures and materials | `garden_textures.py`, `level_textures.py` | `Textures/Garden/`, `Materials/Garden/materials.txt` |
+
+In Unity, [CustomDress.cs](Assets/Scripts/Levels/CustomDress.cs) puts the models on using the `dress.txt` lists, and [PlainDress.cs](Assets/Scripts/Levels/PlainDress.cs) gives every shape that is still plain rounded edges and a texture in its own colour. Solid shapes are unchanged, except that the replacement trees added as scenery are now solid only at the trunk.
+
+---
+
 ## Shared across every level
 
 | Asset | Kind | Size | Notes | Priority |
@@ -59,7 +74,11 @@ A round lawn with a door to every level, a fountain and the wardrobe corner.
 
 Flower pots, a pond, a shed, bouncy mushrooms, a hose, and the Old Oak with the nest.
 
-**Already covered:** grass, Kenney background trees, bushes, flowers, rocks, stumps, logs, pets, planters, houses beyond the fence. **Custom, done:** garden gnome, bird house, wheelbarrow.
+**Reworked and checked in the game:** every model below, plus the trees, bushes, flowers, grass, toadstools, rocks, stump, log, signpost, planter, bunny, cat, dog, gnome, bird house and the neighbours' houses, which replace the Kenney pieces in this level. They have photo textures (ambientCG, CC0) or ones made for the game, surface detail, cut-out leaves and a gentle breeze.
+
+- `BlenderSources/garden_textures.py` makes the textures and `Materials/Garden/materials.txt` (the list of materials).
+- `BlenderSources/garden_level.py` (with `garden_kit.py` and `garden_pictures.py`) makes the models and preview pictures.
+- Unity makes the materials from the list by itself, or use Robin > Make Garden Materials.
 
 | Asset | Kind | Size | Notes | Priority |
 |---|---|---|---|---|

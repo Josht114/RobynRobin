@@ -20,6 +20,7 @@ public class PrettyCamera : MonoBehaviour
     const int MaxLevels = 6;
     static Shader shader;
     Material mat;
+    bool soft; // the new look keeps the detail in bright walls, floors and sweets
     readonly RenderTexture[] levels = new RenderTexture[MaxLevels];
 
     void OnEnable()
@@ -31,6 +32,7 @@ public class PrettyCamera : MonoBehaviour
             return;
         }
         mat = new Material(shader) { hideFlags = HideFlags.HideAndDontSave };
+        soft = Look.New;
     }
 
     void OnDisable()
@@ -56,6 +58,7 @@ public class PrettyCamera : MonoBehaviour
         mat.SetFloat("_Vignette", vignette);
         mat.SetFloat("_Exposure", exposure);
         mat.SetColor("_Tint", tint);
+        mat.SetFloat("_Shoulder", soft ? 0.8f : 1000f);
 
         // Blur the bright parts down through smaller and smaller copies, then add them back up.
         var format = src.format == RenderTextureFormat.ARGBHalf || src.format == RenderTextureFormat.DefaultHDR

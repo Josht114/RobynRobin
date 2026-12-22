@@ -1,0 +1,966 @@
+christmas|Snow|0.93 0.95 1.0
+christmas|Frozen Pond|0.65 0.85 1.0
+christmas|Tree Tier|0.12 0.42 0.22
+christmas|Snow On Branches|0.93 0.95 1.0
+christmas|Star Point|1 0.8 0.2
+christmas|Roof|0.93 0.95 1.0
+christmas|Chimney|0.55 0.3 0.25
+christmas|Chimney Snow|0.93 0.95 1.0
+christmas|Door|0.35 0.2 0.12
+christmas|Wreath|0.12 0.42 0.22
+christmas|Window|1.0 0.78 0.42
+christmas|Flying Sleigh|0.85 0.12 0.16
+christmas|Sleigh Back|0.85 0.12 0.16
+christmas|Runner|1 0.8 0.2
+christmas|Sleigh Lamp|1.0 0.78 0.42
+christmas|Giant Present|0.9 0.15 0.2
+christmas|Springy Lid|0.9 0.15 0.2
+christmas|Ribbon|1 0.8 0.2
+christmas|Bow|1 0.8 0.2
+christmas|Lamp Post|0.08 0.08 0.09
+christmas|Lamp|1.0 0.78 0.42
+christmas|Pine Trunk|0.35 0.22 0.14
+christmas|Pine|0.12 0.42 0.22
+christmas|Pine Snow|0.93 0.95 1.0
+christmas|Bell Post|0.35 0.22 0.14
+christmas|Bell Arm|0.35 0.22 0.14
+christmas|Jingle Bell|1 0.8 0.2
+christmas|Snow Base|0.93 0.95 1.0
+christmas|Snow Middle|0.93 0.95 1.0
+christmas|Snow Head|0.93 0.95 1.0
+christmas|Coal Eye|0.08 0.08 0.09
+christmas|Grumpy Brow|0.08 0.08 0.09
+christmas|Stick Arm|0.35 0.22 0.14
+christmas|Button|0.08 0.08 0.09
+christmas|Carrot Nose|1.0 0.5 0.1
+christmas|Frown|0.08 0.08 0.09
+christmas|Scarf|0.85 0.12 0.16
+christmas|Body|0.35 0.7 0.3
+christmas|Fur Tuft|0.35 0.7 0.3
+christmas|Belly|0.7 0.9 0.6
+christmas|Head|0.35 0.7 0.3
+christmas|Face|0.7 0.9 0.6
+christmas|Eye|1 1 1
+christmas|Pupil|0.08 0.08 0.09
+christmas|Bushy Brow|0.25 0.55 0.22
+christmas|Fang|1 1 1
+christmas|Horn|0.95 0.92 0.82
+christmas|Arm|0.25 0.55 0.22
+christmas|Hand|0.7 0.9 0.6
+christmas|Foot|0.7 0.9 0.6
+christmas|Mouth|0.08 0.08 0.09
+christmas|Hat Trim|0.93 0.95 1.0
+christmas|Hat|0.85 0.12 0.16
+christmas|Pompom|0.93 0.95 1.0
+circus|Sawdust|0.8 0.62 0.4
+circus|Tent Wall|0.85 0.16 0.2
+circus|Curtain|0.52 0.28 0.75
+circus|Curtain Rail|1 0.8 0.2
+circus|Entrance Star|1 0.8 0.2
+circus|Ring Floor|0.93 0.79 0.55
+circus|Ring Curb|0.85 0.16 0.2
+circus|Podium Low|0.18 0.42 0.85
+circus|Podium Middle|0.85 0.16 0.2
+circus|Podium Top|1.0 0.8 0.18
+circus|Wire Mast|0.85 0.16 0.2
+circus|Wire Platform|0.66 0.46 0.28
+circus|Tightrope|0.98 0.93 0.8
+circus|Safety Net|0.12 0.68 0.66
+circus|Net Post|1.0 0.8 0.18
+circus|Trampoline Mat|0.12 0.11 0.14
+circus|Trapeze Bar|1.0 0.8 0.18
+circus|Trapeze Rope|0.98 0.93 0.8
+circus|Acrobat Stand|0.52 0.28 0.75
+circus|Star Podium|0.18 0.42 0.85
+circus|Elephant Body|0.58 0.6 0.68
+circus|Elephant Head|0.58 0.6 0.68
+circus|Saddle|0.85 0.16 0.2
+circus|Elephant Leg|0.58 0.6 0.68
+circus|Elephant Ear|0.58 0.6 0.68
+circus|Ear Inside|0.92 0.66 0.72
+circus|Elephant Eye|0.05 0.05 0.05
+circus|Tusk|1 1 1
+circus|Trunk|0.58 0.6 0.68
+circus|Elephant Tail|0.58 0.6 0.68
+circus|Tub|1.0 0.8 0.18
+circus|Tall Tub|0.18 0.42 0.85
+circus|Peanut Bucket|0.85 0.16 0.2
+circus|Peanut|0.82 0.62 0.34
+circus|Carousel Base|0.85 0.16 0.2
+circus|Carousel Column|1.0 0.8 0.18
+circus|Carousel Roof|0.98 0.93 0.8
+circus|Horse Body|0.62 0.42 0.3
+circus|Horse Neck|0.62 0.42 0.3
+circus|Horse Head|0.62 0.42 0.3
+circus|Horse Tail|0.12 0.11 0.14
+circus|Horse Leg|0.62 0.42 0.3
+circus|Horse Pole|1 0.8 0.2
+circus|Striker Tower|0.18 0.42 0.85
+circus|Striker Puck|0.85 0.16 0.2
+circus|Striker Bell|1 0.8 0.2
+circus|Striker Pad|0.85 0.16 0.2
+circus|Popcorn Cart|0.85 0.16 0.2
+circus|Popcorn Case|1.0 0.93 0.65
+circus|Popcorn Roof|0.98 0.93 0.8
+circus|Crate|0.66 0.46 0.28
+circus|Face|0.85 0.64 0.46
+circus|Eye|0.05 0.05 0.05
+circus|Hand|0.85 0.64 0.46
+circus|Tyre|0.12 0.11 0.14
+circus|Hub|1.0 0.8 0.18
+circus|Spoke|0.85 0.16 0.2
+circus|Seat Post|0.58 0.6 0.68
+circus|Body|0.18 0.42 0.85
+circus|Ruff|0.98 0.93 0.8
+circus|Head|1.0 0.88 0.78
+circus|Nose|0.85 0.16 0.2
+circus|Mouth|0.85 0.16 0.2
+circus|Button|1.0 0.8 0.18
+circus|Hair|1.0 0.45 0.1
+circus|Cross Eyebrow|0.12 0.11 0.14
+circus|Leg|0.18 0.42 0.85
+circus|Shoe|0.85 0.16 0.2
+circus|Arm|0.18 0.42 0.85
+circus|Little Hat|0.52 0.28 0.75
+circus|Hat Brim|0.52 0.28 0.75
+circus|Mane|0.68 0.34 0.12
+circus|Muzzle|1.0 0.9 0.72
+circus|Ear|0.95 0.7 0.3
+circus|Paw|1.0 0.9 0.72
+circus|Tail|0.95 0.7 0.3
+circus|Tail Tuft|0.68 0.34 0.12
+circus|Big Ball|0.85 0.16 0.2
+circus|Ball Band|0.98 0.93 0.8
+florist|Floor Tile|0.8 0.5 0.38
+florist|Shop Window|0.8 0.95 1.0
+florist|Shop Door|0.7 0.52 0.34
+florist|Giant Pot|0.82 0.45 0.3
+florist|Pot Rim|0.82 0.45 0.3
+florist|Soil|0.4 0.26 0.12
+florist|Crate|0.7 0.52 0.34
+florist|Stem|0.3 0.62 0.28
+florist|Leaf|0.3 0.62 0.28
+florist|Sunflower Head|0.4 0.26 0.12
+florist|Petal|1.0 0.8 0.15
+florist|Flower Stand|0.7 0.52 0.34
+florist|Flowers|1.0 0.35 0.5
+florist|Basket|0.55 0.4 0.25
+florist|Trailing Flowers|1.0 0.35 0.5
+florist|Chain|0.4 0.4 0.42
+florist|Counter|0.7 0.52 0.34
+florist|Counter Top|0.92 0.9 0.85
+florist|Stool|0.85 0.35 0.35
+florist|Till|0.3 0.3 0.35
+florist|Till Display|0.4 1.0 0.5
+florist|Vase|0.4 0.6 0.9
+florist|Rose|1.0 0.35 0.5
+florist|Shop Bell|1 0.8 0.2
+florist|Tulip Stem|0.3 0.62 0.28
+florist|Tulip Cup|1.0 0.35 0.5
+florist|Tulip Petal|1.0 0.35 0.5
+florist|Watering Can|0.35 0.7 0.45
+florist|Can Handle|0.35 0.7 0.45
+florist|Can Spout|0.35 0.7 0.45
+florist|Bee Body|1.0 0.8 0.15
+florist|Stripe|0.05 0.05 0.05
+florist|Bee Head|0.05 0.05 0.05
+florist|Wing|1 1 1
+florist|Eye|1 1 1
+florist|Stinger|0.05 0.05 0.05
+florist|Bucket|0.7 0.72 0.75
+florist|Flower Stem|0.3 0.62 0.28
+florist|Bloom|1.0 0.35 0.5
+garden|Tap Post|0.55 0.55 0.58
+garden|Tap Spout|0.85 0.65 0.25
+garden|Tap Handle|0.85 0.15 0.15
+garden|Hose Reel|0.25 0.65 0.25
+garden|Hose|0.25 0.65 0.25
+garden|Nozzle|0.85 0.65 0.25
+garden|Lawn|0.45 0.7 0.32
+garden|Fields|0.38 0.6 0.28
+garden|Picket|0.96 0.94 0.89
+garden|Rail|0.96 0.94 0.89
+garden|Stepping Stone|0.68 0.68 0.64
+garden|Raised Bed|0.66 0.48 0.3
+garden|Bed Soil|0.38 0.26 0.18
+garden|Low Hedge|0.2 0.46 0.21
+garden|Base|0.68 0.68 0.64
+garden|Pedestal|0.68 0.68 0.64
+garden|Bowl|0.68 0.68 0.64
+garden|Bath Water|0.3 0.62 0.88
+garden|Water|0.3 0.62 0.88
+garden|Water Trigger|0.3 0.62 0.88
+garden|Edge Stone|0.68 0.68 0.64
+garden|Lily Pad|0.27 0.64 0.3
+garden|Water Lily|1.0 0.7 0.85
+garden|Big Rock|0.68 0.68 0.64
+garden|Shed|0.56 0.77 0.72
+garden|Roof|0.68 0.31 0.25
+garden|Door|0.46 0.32 0.2
+garden|Window|0.75 0.9 1.0
+garden|Window Frame|0.96 0.94 0.89
+garden|Moving Plank|0.66 0.48 0.3
+garden|Flower Pot|0.82 0.44 0.27
+garden|Pot Rim|0.82 0.44 0.27
+garden|Pot Soil|0.38 0.26 0.18
+garden|Trunk|0.4 0.29 0.2
+garden|Branch 1|0.46 0.32 0.2
+garden|Branch 2|0.46 0.32 0.2
+garden|Branch 3|0.46 0.32 0.2
+garden|Branch 4|0.46 0.32 0.2
+garden|Branch 5|0.46 0.32 0.2
+garden|Leaves|0.3 0.62 0.26
+garden|Tall Hedge|0.2 0.46 0.21
+garden|Trellis Top|0.66 0.48 0.3
+garden|Trellis Post|0.66 0.48 0.3
+garden|Rose|0.9 0.2 0.3
+garden|Rose Leaves|0.22 0.5 0.22
+garden|Leaf Lift|0.3 0.62 0.26
+garden|Leaf Vein|0.22 0.5 0.22
+garden|Crate|0.66 0.48 0.3
+garden|Tray|0.85 0.25 0.2
+garden|Wheel|0.15 0.15 0.15
+garden|Handle|0.46 0.32 0.2
+garden|Stem|0.96 0.92 0.82
+garden|Cap|0.9 0.2 0.16
+garden|Spot|1 1 1
+garden|Middle|1.0 0.85 0.2
+garden|Puff|1 1 1
+haunted|Tile|0.16 0.12 0.2
+haunted|Pit Glow|0.35 0.1 0.5
+haunted|Broken Edge|0.33 0.22 0.16
+haunted|Floorboard|0.33 0.22 0.16
+haunted|Drifting Floorboard|0.33 0.22 0.16
+haunted|Panelling|0.2 0.13 0.1
+haunted|Window|0.62 0.72 1.0
+haunted|Window Bar|0.18 0.18 0.2
+haunted|Sill|0.22 0.14 0.1
+haunted|Portrait Frame|0.72 0.58 0.3
+haunted|Portrait|0.5 0.35 0.3
+haunted|Painted Face|0.85 0.75 0.65
+haunted|Glowing Eye|1.0 0.9 0.3
+haunted|Cobweb|0.85 0.85 0.9
+haunted|Step|0.33 0.22 0.16
+haunted|Carpet|0.55 0.1 0.15
+haunted|Stair Ramp|0.33 0.22 0.16
+haunted|Banister Post|0.22 0.14 0.1
+haunted|Handrail|0.22 0.14 0.1
+haunted|Landing|0.22 0.14 0.1
+haunted|Landing Carpet|0.55 0.1 0.15
+haunted|Balcony|0.33 0.22 0.16
+haunted|Pillar|0.22 0.14 0.1
+haunted|Rail Post|0.22 0.14 0.1
+haunted|Rail|0.22 0.14 0.1
+haunted|Table Top|0.22 0.14 0.1
+haunted|Table Leg|0.22 0.14 0.1
+haunted|Tablecloth|0.45 0.08 0.12
+haunted|Piano|0.08 0.07 0.09
+haunted|Keys|0.95 0.92 0.82
+haunted|Grandfather Clock|0.22 0.14 0.1
+haunted|Clock Face|0.95 0.92 0.82
+haunted|Armchair Seat|0.35 0.12 0.18
+haunted|Armchair Back|0.35 0.12 0.18
+haunted|Rug|0.3 0.1 0.15
+haunted|Cauldron|0.18 0.18 0.2
+haunted|Brew|0.3 1.0 0.4
+haunted|Candelabra Stand|0.18 0.18 0.2
+haunted|Candelabra Arm|0.18 0.18 0.2
+haunted|Candle|0.95 0.92 0.82
+haunted|Flame|1.0 0.62 0.22
+haunted|Floating Coffin|0.22 0.14 0.1
+haunted|Coffin Lid|0.33 0.22 0.16
+haunted|Coffin Cross|0.72 0.58 0.3
+haunted|Floating Frame|0.72 0.58 0.3
+haunted|Candle Shelf|0.22 0.14 0.1
+haunted|Chandelier|0.72 0.58 0.3
+haunted|Chain|0.18 0.18 0.2
+haunted|Crystal|0.8 0.9 1.0
+haunted|Little Pumpkin|1.0 0.5 0.1
+haunted|Stalk|0.3 0.4 0.15
+haunted|Bouncy Pumpkin|1.0 0.5 0.1
+haunted|Face|1.0 0.85 0.3
+house|Floorboard|0.72 0.52 0.33
+house|Tile|0.92 0.92 0.9
+house|Skirting|1 1 1
+house|Window|0.65 0.85 1.0
+house|Window Frame|1 1 1
+house|Curtain|0.85 0.4 0.4
+house|Picture Frame|0.42 0.28 0.18
+house|Picture|0.5 0.75 0.55
+house|Rug|0.75 0.35 0.3
+house|Rug Pattern|0.95 0.8 0.5
+house|Sofa Seat|0.33 0.5 0.76
+house|Sofa Back|0.33 0.5 0.76
+house|Sofa Arm|0.33 0.5 0.76
+house|Cushion|1.0 0.75 0.3
+house|Pouffe|0.55 0.75 0.45
+house|Wall Shelf|0.42 0.28 0.18
+house|Little Plant|0.3 0.6 0.3
+house|Coffee Table|0.42 0.28 0.18
+house|Table Leg|0.42 0.28 0.18
+house|Book|0.7 0.2 0.25
+house|Mug|0.95 0.95 0.98
+house|Tea|0.55 0.35 0.2
+house|Side Table|0.42 0.28 0.18
+house|Lamp Base|0.42 0.28 0.18
+house|Lamp Pole|0.78 0.8 0.82
+house|Lampshade|1.0 0.9 0.65
+house|TV Unit|0.42 0.28 0.18
+house|TV|0.1 0.1 0.12
+house|Screen|0.35 0.55 0.9
+house|TV Remote|0.12 0.12 0.14
+house|Remote Button|0.9 0.2 0.2
+house|Plant Pot|0.8 0.45 0.3
+house|Leaves|0.3 0.6 0.3
+house|Bookcase|0.42 0.28 0.18
+house|Shelf Edge|0.62 0.44 0.28
+house|Kitchen Table|0.72 0.52 0.33
+house|Fruit Bowl|1 1 1
+house|Apple|0.85 0.15 0.15
+house|Stool|0.85 0.3 0.3
+house|Counter|0.5 0.68 0.58
+house|Worktop|0.9 0.88 0.84
+house|Cupboard Door Line|0.38 0.52 0.45
+house|Sink|0.78 0.8 0.82
+house|Tap|0.78 0.8 0.82
+house|Hob Ring|0.1 0.1 0.1
+house|Kitchen Window|0.65 0.85 1.0
+house|Cereal Box|1.0 0.8 0.2
+house|Cereal Picture|0.9 0.3 0.3
+house|Toaster|0.78 0.8 0.82
+house|Toaster Slot|0.15 0.15 0.15
+house|Fridge Back|1 1 1
+house|Fridge Side|1 1 1
+house|Fridge Top|1 1 1
+house|Fridge Floor|0.86 0.93 0.98
+house|Fridge Lining|0.86 0.93 0.98
+house|Fridge Shelf|0.8 0.92 1.0
+house|Milk Carton|1 1 1
+house|Milk Label|0.3 0.5 0.95
+house|Cheese|1.0 0.85 0.3
+house|Jelly|1.0 0.3 0.45
+house|Bottle|0.4 0.8 0.5
+house|Fridge Door|1 1 1
+house|Door Lining|0.86 0.93 0.98
+house|Fridge Handle|0.78 0.8 0.82
+house|Fridge Line|0.78 0.8 0.82
+house|Fridge Magnet|1.0 0.4 0.5
+house|Chair Seat|0.62 0.44 0.28
+house|Chair Leg|0.62 0.44 0.28
+house|Chair Back|0.62 0.44 0.28
+house|Track|0.5 0.5 0.55
+house|Sleeper|0.42 0.28 0.18
+house|Toy Train|0.9 0.25 0.25
+house|Cab|0.2 0.4 0.8
+house|Chimney|0.15 0.15 0.15
+house|Wheel|0.15 0.15 0.15
+hub|Lawn|0.45 0.74 0.32
+hub|Mown Circle|0.38 0.66 0.28
+hub|Hedge|0.22 0.5 0.22
+hub|Fountain|0.8 0.78 0.74
+hub|Fountain Water|0.45 0.72 0.95
+hub|Fountain Pillar|0.8 0.78 0.74
+hub|Fountain Top|0.8 0.78 0.74
+hub|Splash|0.45 0.72 0.95
+hub|Stem|0.22 0.5 0.22
+hub|Flower|1.0 0.4 0.55
+hub|Cap|0.9 0.2 0.2
+hub|Step|0.8 0.78 0.74
+hub|Star|1 0.8 0.2
+hub|Wardrobe|0.62 0.44 0.28
+hub|Wardrobe Door|0.62 0.44 0.28
+hub|Knob|1 0.8 0.2
+hub|Hanger Sign|1.0 0.55 0.7
+hub|Dressing Pad|1.0 0.55 0.7
+hub|Plinth|0.8 0.78 0.74
+kidsroom|Floorboard|0.78 0.62 0.45
+kidsroom|Rug|1.0 0.85 0.4
+kidsroom|Rug Ring|0.95 0.5 0.6
+kidsroom|Window|0.75 0.9 1.0
+kidsroom|Wallpaper Spot|1.0 0.3 0.35
+kidsroom|Castle Wall|0.8 0.78 0.88
+kidsroom|Battlement|0.8 0.78 0.88
+kidsroom|Castle Gate|0.85 0.7 0.48
+kidsroom|Flag Pole|0.85 0.7 0.48
+kidsroom|Flag|1.0 0.3 0.35
+kidsroom|Castle Tower|0.8 0.78 0.88
+kidsroom|Tower Window|1.0 0.85 0.4
+kidsroom|Toy Block|1.0 0.3 0.35
+kidsroom|Block Letter|1 1 1
+kidsroom|Bunk Post|0.85 0.7 0.48
+kidsroom|Bottom Bunk|0.85 0.7 0.48
+kidsroom|Bottom Duvet|1.0 0.55 0.35
+kidsroom|Pillow|1 1 1
+kidsroom|Top Bunk|0.85 0.7 0.48
+kidsroom|Top Duvet|0.35 0.7 0.95
+kidsroom|Safety Rail|0.85 0.7 0.48
+kidsroom|Ladder Rung|0.85 0.7 0.48
+kidsroom|Shelf|0.85 0.7 0.48
+kidsroom|Toy Car|1.0 0.3 0.35
+kidsroom|Rail|0.5 0.5 0.55
+kidsroom|Sleeper|0.85 0.7 0.48
+kidsroom|Engine|1.0 0.3 0.35
+kidsroom|Cab|1.0 0.3 0.35
+kidsroom|Chimney|0.12 0.12 0.14
+kidsroom|Carriage|1.0 0.3 0.35
+kidsroom|Carriage 2|1.0 0.3 0.35
+kidsroom|Wheel|0.12 0.12 0.14
+kidsroom|Whistle Button|1.0 0.3 0.35
+kidsroom|Jack Box|1.0 0.3 0.35
+kidsroom|Jack Head|1.0 0.85 0.75
+kidsroom|Jack Nose|1.0 0.3 0.35
+kidsroom|Jack Hat|1.0 0.3 0.35
+kidsroom|Top Point|0.12 0.12 0.14
+kidsroom|Top Body|1.0 0.3 0.35
+kidsroom|Top Stripe|1.0 0.3 0.35
+kidsroom|Top Handle|0.12 0.12 0.14
+kidsroom|Top Marker|1 1 1
+kidsroom|Toy Box|1.0 0.3 0.35
+kidsroom|Toy Box Lid|1.0 0.3 0.35
+kidsroom|Teddy Ear|0.7 0.5 0.3
+kidsroom|Ball|1.0 0.3 0.35
+kidsroom|Rocker|0.85 0.7 0.48
+kidsroom|Horse Legs|0.85 0.7 0.48
+kidsroom|Horse Body|1 1 1
+kidsroom|Horse Back|1 1 1
+kidsroom|Saddle|1.0 0.3 0.35
+kidsroom|Horse Neck|1 1 1
+kidsroom|Horse Head|1 1 1
+kidsroom|Mane|0.6 0.35 0.2
+kidsroom|Bedside Table|0.85 0.7 0.48
+kidsroom|Night Light|1.0 0.9 0.5
+kidsroom|Glow Star|1 0.8 0.2
+kidsroom|Robot Legs|0.7 0.75 0.82
+kidsroom|Robot Body|0.7 0.75 0.82
+kidsroom|Robot Head|0.7 0.75 0.82
+kidsroom|Robot Eye|1.0 0.3 0.35
+kidsroom|Robot Arm|0.7 0.75 0.82
+kidsroom|Robot Aerial|0.12 0.12 0.14
+kidsroom|Wind-up Key|1 0.8 0.2
+kitchen|Floor Tile|0.95 0.93 0.88
+kitchen|Window|0.7 0.88 1.0
+kitchen|Cupboards|0.45 0.65 0.6
+kitchen|Worktop|0.85 0.8 0.72
+kitchen|Cupboard Door|0.45 0.65 0.6
+kitchen|Handle|0.78 0.8 0.82
+kitchen|Wall Cupboards|0.45 0.65 0.6
+kitchen|Biscuit Tin|0.9 0.25 0.22
+kitchen|Flour Bag|1 1 1
+kitchen|Flour Label|0.3 0.5 0.9
+kitchen|Sink|0.78 0.8 0.82
+kitchen|Sink Water|0.6 0.8 1.0
+kitchen|Tap|0.78 0.8 0.82
+kitchen|Tap Spout|0.78 0.8 0.82
+kitchen|Tap Handle|0.9 0.25 0.22
+kitchen|Hob|0.15 0.15 0.17
+kitchen|Kettle|0.9 0.25 0.22
+kitchen|Kettle Spout|0.9 0.25 0.22
+kitchen|Kettle Lid|0.15 0.15 0.17
+kitchen|Mixer Base|1 1 1
+kitchen|Mixer Bowl|0.78 0.8 0.82
+kitchen|Mixer Arm|1 1 1
+kitchen|Pan|0.15 0.15 0.17
+kitchen|Pan Handle|0.15 0.15 0.17
+kitchen|Table Top|0.72 0.52 0.32
+kitchen|Table Leg|0.72 0.52 0.32
+kitchen|Tablecloth Stripe|0.9 0.25 0.22
+kitchen|Chair Seat|0.72 0.52 0.32
+kitchen|Chair Back|0.72 0.52 0.32
+kitchen|Chair Legs|0.72 0.52 0.32
+kitchen|Cake|0.98 0.85 0.75
+kitchen|Icing|1.0 0.55 0.7
+kitchen|Cherry|0.9 0.25 0.22
+kitchen|Cereal Box|1.0 0.75 0.2
+kitchen|Cereal Sun|0.9 0.25 0.22
+kitchen|Jelly|0.4 0.85 0.4
+kitchen|Teapot|0.4 0.6 0.95
+kitchen|Teapot Lid|0.4 0.6 0.95
+kitchen|Dresser Base|0.72 0.52 0.32
+kitchen|Dresser Top|0.72 0.52 0.32
+kitchen|Shelf|0.72 0.52 0.32
+kitchen|Plate|1 1 1
+kitchen|Dresser Crown|0.72 0.52 0.32
+kitchen|Pedal Bin|0.78 0.8 0.82
+kitchen|Bin Lid|0.78 0.8 0.82
+kitchen|Kitchen Stool|0.9 0.25 0.22
+kitchen|Toaster Body|0.78 0.8 0.82
+kitchen|Slot|0.15 0.15 0.17
+kitchen|Toast|0.85 0.6 0.3
+kitchen|Wind-up Key|1 0.8 0.2
+kitchen|Eye|1 1 1
+kitchen|Pupil|0.15 0.15 0.17
+kitchen|Foot|0.15 0.15 0.17
+moon|Moon Ground|0.62 0.62 0.64
+moon|Edge Rock|0.4 0.4 0.44
+moon|Earth|0.25 0.5 0.95
+moon|Continent|0.3 0.75 0.35
+moon|Cloud|1 1 1
+moon|Star|1 1 1
+moon|Moon Jelly|0.5 1.0 0.8
+moon|Crater Floor|0.48 0.48 0.52
+moon|Crater Rim|0.62 0.62 0.64
+moon|Moon Rock|0.4 0.4 0.44
+moon|Rock Lump|0.4 0.4 0.44
+moon|Floating Rock|0.48 0.48 0.52
+moon|Lander Foot|0.65 0.67 0.72
+moon|Lander Leg|0.65 0.67 0.72
+moon|Lander Base|0.95 0.78 0.3
+moon|Lander Cabin|0.95 0.95 0.96
+moon|Lander Window|0.4 0.8 1.0
+moon|Antenna|0.65 0.67 0.72
+moon|Dish|0.95 0.95 0.96
+moon|Hatch|0.65 0.67 0.72
+moon|Flag Pole|0.65 0.67 0.72
+moon|Flag|0.88 0.22 0.2
+moon|Flag Robin|0.95 0.95 0.96
+moon|Launch Pad|0.65 0.67 0.72
+moon|Rocket Body|0.95 0.95 0.96
+moon|Rocket Stripe|0.88 0.22 0.2
+moon|Rocket Fin|0.88 0.22 0.2
+moon|Porthole|0.4 0.8 1.0
+moon|Nose Cone|0.88 0.22 0.2
+moon|Gantry Post|0.88 0.22 0.2
+moon|Gantry Platform|0.65 0.67 0.72
+moon|Gantry Arm|0.65 0.67 0.72
+moon|Control Box|0.65 0.67 0.72
+moon|Launch Button|0.88 0.22 0.2
+moon|Buggy Body|0.95 0.95 0.96
+moon|Buggy Seat|0.95 0.78 0.3
+moon|Wheel|0.4 0.4 0.44
+moon|Aerial|0.65 0.67 0.72
+moon|Aerial Light|0.88 0.22 0.2
+office|Carpet Tile|0.42 0.48 0.58
+office|Window|0.7 0.85 1.0
+office|Whiteboard|1 1 1
+office|Clock|1 1 1
+office|Desk|0.85 0.78 0.65
+office|Desk Side|0.6 0.62 0.66
+office|Monitor|0.12 0.12 0.14
+office|Screen|0.4 0.75 1.0
+office|Monitor Stand|0.12 0.12 0.14
+office|Keyboard|0.85 0.85 0.85
+office|Mug|0.85 0.25 0.25
+office|Chair Base|0.12 0.12 0.14
+office|Chair Post|0.6 0.62 0.66
+office|Chair Seat|0.2 0.35 0.65
+office|Chair Back|0.2 0.35 0.65
+office|Printer Cabinet|0.6 0.62 0.66
+office|Printer|0.9 0.9 0.9
+office|Paper Tray|1 1 1
+office|Ring Binder|0.85 0.25 0.25
+office|Box File|0.72 0.56 0.38
+office|Bookshelf|0.55 0.4 0.28
+office|Book|0.85 0.25 0.25
+office|Filing Cabinet|0.6 0.62 0.66
+office|Plant Pot|0.85 0.5 0.35
+office|Plant|0.3 0.6 0.3
+office|Stress Ball|1.0 0.55 0.2
+office|Water Cooler|1 1 1
+office|Water Bottle|0.5 0.8 1.0
+office|Photocopier|0.88 0.88 0.86
+office|Copier Lid|0.3 0.3 0.32
+office|Vent Grille|0.6 0.62 0.66
+office|Vent Switch|0.3 0.8 0.4
+office|Vacuum Body|0.12 0.12 0.14
+office|Vacuum Top|0.6 0.62 0.66
+office|Vacuum Light|0.3 1.0 0.5
+pirate|Beach|0.95 0.85 0.6
+pirate|Sea Bed|0.86 0.74 0.5
+pirate|Shore|0.86 0.74 0.5
+pirate|Sea|0.12 0.58 0.75
+pirate|Dune|0.95 0.85 0.6
+pirate|Far Island|0.28 0.62 0.28
+pirate|Sea Rock|0.62 0.6 0.56
+pirate|Jetty Step|0.55 0.38 0.23
+pirate|Jetty Deck|0.55 0.38 0.23
+pirate|Jetty Post|0.45 0.28 0.17
+pirate|Gangplank|0.74 0.55 0.35
+pirate|Hull|0.45 0.28 0.17
+pirate|Main Deck|0.74 0.55 0.35
+pirate|Bow|0.45 0.28 0.17
+pirate|Bow Deck|0.74 0.55 0.35
+pirate|Bowsprit|0.55 0.38 0.23
+pirate|Cabin|0.78 0.16 0.16
+pirate|Quarter Deck|0.74 0.55 0.35
+pirate|Step|0.55 0.38 0.23
+pirate|Cabin Door|0.45 0.28 0.17
+pirate|Cabin Window|1.0 0.82 0.45
+pirate|Forecastle|0.78 0.16 0.16
+pirate|Fore Deck|0.74 0.55 0.35
+pirate|Crate|0.55 0.38 0.23
+pirate|Barrel|0.55 0.38 0.23
+pirate|Stern Rail|0.55 0.38 0.23
+pirate|Mast|0.55 0.38 0.23
+pirate|Lantern|1.0 0.82 0.45
+pirate|Lantern Post|0.1 0.1 0.12
+pirate|Cargo Lift|0.55 0.38 0.23
+pirate|Bell Post|0.55 0.38 0.23
+pirate|Bell Arm|0.55 0.38 0.23
+pirate|Ship's Bell|1 0.8 0.2
+pirate|Ship Rail|0.55 0.38 0.23
+pirate|Sail|0.96 0.92 0.82
+pirate|Yard|0.55 0.38 0.23
+pirate|Body|0.2 0.75 0.3
+pirate|Head|0.78 0.16 0.16
+pirate|Beak|1.0 0.75 0.2
+pirate|Tail|0.25 0.42 0.68
+pirate|Wing|0.25 0.42 0.68
+pirate|Eye|0.05 0.05 0.05
+pirate|Main Mast|0.55 0.38 0.23
+pirate|Crow's Nest|0.55 0.38 0.23
+pirate|Flag Pole|0.55 0.38 0.23
+pirate|Pirate Flag|0.1 0.1 0.12
+pirate|Flag Skull|0.94 0.92 0.84
+pirate|Flag Bone|0.94 0.92 0.84
+pirate|Wheel Stand|0.55 0.38 0.23
+pirate|Wheel Rim|0.55 0.38 0.23
+pirate|Wheel Spoke|0.45 0.28 0.17
+pirate|Whale Body|0.25 0.42 0.68
+pirate|Whale Belly|0.85 0.92 0.96
+pirate|Whale Eye|0.05 0.05 0.05
+pirate|Whale Tail|0.25 0.42 0.68
+pirate|Whale Tail Stem|0.25 0.42 0.68
+pirate|Blowhole|0.1 0.1 0.12
+pirate|Sandcastle Base|0.86 0.74 0.5
+pirate|Sandcastle Middle|0.86 0.74 0.5
+pirate|Sandcastle Tower|0.86 0.74 0.5
+pirate|Sandcastle Turret|0.86 0.74 0.5
+pirate|X Marks The Spot|0.78 0.16 0.16
+pirate|Rowing Boat|0.78 0.16 0.16
+pirate|Drum|0.78 0.16 0.16
+pirate|Drum Skin|0.96 0.92 0.82
+pirate|Palm Trunk|0.55 0.38 0.23
+pirate|Palm Frond|0.28 0.62 0.28
+pirate|Coconut|0.45 0.28 0.17
+pirate|Island|0.95 0.85 0.6
+pirate|Rock Step|0.62 0.6 0.56
+pirate|Skull|0.62 0.6 0.56
+pirate|Skull Eye|0.1 0.1 0.12
+pirate|Skull Glow|0.4 1.0 0.6
+pirate|Skull Nose|0.1 0.1 0.12
+pirate|Skull Tooth|0.94 0.92 0.84
+pirate|Fire Stone|0.62 0.6 0.56
+pirate|Flame|1.0 0.6 0.15
+pirate|Gull Body|1 1 1
+pirate|Gull Wing|0.85 0.88 0.92
+pirate|Puff|1 1 1
+pirate|Hat Brim|0.1 0.1 0.12
+pirate|Hat Top|0.1 0.1 0.12
+pirate|Hat Badge|0.94 0.92 0.84
+pirate|Leg|0.94 0.92 0.84
+pirate|Boot|0.1 0.1 0.12
+pirate|Arm|0.94 0.92 0.84
+pirate|Hips|0.94 0.92 0.84
+pirate|Spine|0.94 0.92 0.84
+pirate|Rib|0.94 0.92 0.84
+pirate|Sash|0.78 0.16 0.16
+pirate|Jaw|0.94 0.92 0.84
+pirate|Cutlass|0.82 0.85 0.9
+pirate|Shell|0.95 0.42 0.18
+pirate|Claw|0.95 0.42 0.18
+pirate|Eye Stalk|0.95 0.42 0.18
+pirate|Pupil|0.05 0.05 0.05
+pirate|Shark Body|0.45 0.52 0.6
+pirate|Shark Fin|0.45 0.52 0.6
+pirate|Shark Tail|0.45 0.52 0.6
+pirate|Chest Body|0.5 0.3 0.16
+pirate|Gold|1 0.8 0.2
+pirate|Chest Lid|0.5 0.3 0.16
+pirate|Chest Lock|1 0.8 0.2
+pool|Floor|0.9 0.95 0.97
+pool|Pool Bottom|0.45 0.75 0.9
+pool|Water|0.25 0.75 0.9
+pool|Lane Float|0.92 0.28 0.28
+pool|Pool Edge|1 1 1
+pool|Ladder Rail|0.8 0.82 0.85
+pool|Window|0.8 0.93 1.0
+pool|Wall Stripe|0.45 0.75 0.9
+pool|Scoreboard|0.1 0.12 0.15
+pool|Scoreboard Lights|1.0 0.55 0.2
+pool|Stand|0.8 0.82 0.85
+pool|Slide Tower|1.0 0.55 0.2
+pool|Tower Stripe|1 1 1
+pool|Waterslide|1.0 0.82 0.22
+pool|Slide Side|0.45 0.75 0.9
+pool|Diving Deck|0.45 0.75 0.9
+pool|Deck Leg|0.8 0.82 0.85
+pool|Step|0.8 0.82 0.85
+pool|High Board|0.45 0.75 0.9
+pool|High Board Pole|0.8 0.82 0.85
+pool|Diving Board|1 1 1
+pool|Ring Hole|0.25 0.75 0.9
+pool|Lilo|1.0 0.55 0.75
+pool|Chair Leg|1 1 1
+pool|Lifeguard Seat|0.92 0.28 0.28
+pool|Umbrella Pole|1 1 1
+pool|Umbrella|1.0 0.82 0.22
+pool|Sun Lounger|1 1 1
+pool|Towel|0.45 0.75 0.9
+pool|Beach Ball|0.92 0.28 0.28
+pool|Stripe|1 1 1
+pool|Plant Pot|1.0 0.55 0.2
+pool|Plant|0.3 0.65 0.3
+pool|Fountain Nozzle|0.8 0.82 0.85
+pool|Button Base|0.8 0.82 0.85
+pool|Big Button|0.92 0.28 0.28
+pool|Shell|0.92 0.28 0.28
+pool|Claw|0.92 0.28 0.28
+pool|Eye Stalk|0.92 0.28 0.28
+pool|Eye|1 1 1
+pool|Pupil|0.05 0.05 0.05
+pool|Leg|0.92 0.28 0.28
+school|Floor Tile|0.72 0.8 0.7
+school|Window|0.7 0.88 1.0
+school|Alphabet Card|0.7 0.45 0.9
+school|Clock|1 1 1
+school|Clock Hand|0.05 0.05 0.05
+school|Poster|0.35 0.75 0.4
+school|Door|0.78 0.58 0.36
+school|Desk|0.78 0.58 0.36
+school|Desk Leg|0.55 0.58 0.62
+school|Chair Seat|0.28 0.5 0.9
+school|Chair Leg|0.55 0.58 0.62
+school|Chair Back|0.28 0.5 0.9
+school|Exercise Book|0.7 0.45 0.9
+school|Rubber|1.0 0.6 0.7
+school|Pencil Bridge|1.0 0.8 0.2
+school|Pencil Tip|0.95 0.85 0.65
+school|Pencil Rubber|1.0 0.6 0.7
+school|Ruler Bridge|0.9 0.9 0.75
+school|Ruler Mark|0.05 0.05 0.05
+school|Paper Aeroplane|1 1 1
+school|Fold|1 1 1
+school|Teacher's Desk|0.78 0.58 0.36
+school|Desk Front|0.78 0.58 0.36
+school|Desk Side|0.78 0.58 0.36
+school|Teacher's Chair|0.9 0.25 0.25
+school|Chair Post|0.55 0.58 0.62
+school|Book Pile|0.28 0.5 0.9
+school|Apple|0.9 0.25 0.25
+school|Books|1.0 0.8 0.2
+school|Globe Stand|0.55 0.58 0.62
+school|Globe|0.28 0.5 0.9
+school|Land|0.35 0.75 0.4
+school|Bell Base|0.78 0.58 0.36
+school|School Bell|1 0.8 0.2
+school|Blackboard|0.16 0.32 0.24
+school|Board Frame|0.78 0.58 0.36
+school|Chalk Squiggle|1 1 1
+school|Chalk Ledge|0.78 0.58 0.36
+school|Chalk|1 1 1
+school|Wall Shelf|0.78 0.58 0.36
+school|High Shelf|0.78 0.58 0.36
+school|Tall Cupboard|0.62 0.45 0.3
+school|Cupboard Door|0.78 0.58 0.36
+school|Lockers|0.28 0.5 0.9
+school|Locker Line|0.2 0.35 0.7
+school|Locker Vent|0.2 0.35 0.7
+school|Playground Ball|0.9 0.25 0.25
+school|Stapler Base|0.2 0.2 0.22
+school|Stapler Top|0.9 0.25 0.25
+school|Eye|1 1 1
+school|Pupil|0.05 0.05 0.05
+school|Brow|0.05 0.05 0.05
+softplay|Window|0.8 0.93 1.0
+softplay|String|0.95 0.95 0.95
+softplay|Rope Bridge|0.85 0.7 0.45
+softplay|Net Rope|0.95 0.95 0.95
+softplay|Slide|1.0 0.85 0.25
+softplay|Slide Side|0.95 0.32 0.32
+softplay|Flag Pole|0.95 0.95 0.95
+softplay|Flag|1.0 0.85 0.25
+softplay|Foam Ramp|0.38 0.8 0.42
+softplay|Foam Pillar|0.95 0.32 0.32
+softplay|Soft Drum|0.66 0.46 0.92
+softplay|Big Soft Ball|0.38 0.8 0.42
+softplay|Trampoline Mat|0.12 0.12 0.14
+upstairs|Carpet|0.62 0.55 0.75
+upstairs|Rug|0.95 0.85 0.45
+upstairs|Window|0.65 0.85 1.0
+upstairs|Curtain|0.4 0.6 0.9
+upstairs|Poster|0.9 0.5 0.6
+upstairs|Bed|0.55 0.4 0.28
+upstairs|Duvet|0.98 0.7 0.3
+upstairs|Headboard|0.78 0.6 0.42
+upstairs|Pillow|0.97 0.97 0.97
+upstairs|Bouncy Spot|1.0 0.45 0.6
+upstairs|Wall Shelf|0.78 0.6 0.42
+upstairs|Book|0.95 0.3 0.3
+upstairs|Wardrobe|0.78 0.6 0.42
+upstairs|Wardrobe Door|0.55 0.4 0.28
+upstairs|Knob|1 0.8 0.2
+upstairs|Toy Box|0.95 0.3 0.3
+upstairs|Toy Box Lid|0.95 0.3 0.3
+upstairs|Chest of Drawers|0.97 0.97 0.97
+upstairs|Drawer|0.9 0.9 0.88
+upstairs|Handle|1 0.8 0.2
+upstairs|Lamp Base|0.55 0.4 0.28
+upstairs|Lamp Pole|0.97 0.97 0.97
+upstairs|Lampshade|1.0 0.85 0.6
+upstairs|Teddy|0.65 0.45 0.28
+upstairs|Teddy Head|0.65 0.45 0.28
+upstairs|Teddy Ear|0.65 0.45 0.28
+upstairs|Teddy Nose|0.15 0.1 0.08
+upstairs|Toy Block|0.95 0.3 0.3
+upstairs|Letter|0.97 0.97 0.97
+upstairs|Desk|0.78 0.6 0.42
+upstairs|Desk Leg|0.78 0.6 0.42
+upstairs|Chair Seat|0.95 0.3 0.3
+upstairs|Chair Leg|0.95 0.3 0.3
+upstairs|Chair Back|0.95 0.3 0.3
+upstairs|Laptop|0.3 0.3 0.35
+upstairs|Laptop Screen|0.4 0.7 1.0
+upstairs|Pencil Pot|0.95 0.3 0.3
+upstairs|Shelf|0.78 0.6 0.42
+upstairs|Toy Car|0.95 0.3 0.3
+upstairs|Car Roof|0.95 0.3 0.3
+upstairs|Windscreen|0.7 0.9 1.0
+upstairs|Wheel|0.12 0.12 0.12
+upstairs|Bouncy Ball|0.95 0.3 0.3
+upstairs|Ball Stripe|0.95 0.3 0.3
+upstairs|Robot Body|0.72 0.75 0.8
+upstairs|Robot Head|0.72 0.75 0.8
+upstairs|Robot Eye|0.95 0.3 0.3
+upstairs|Robot Foot|0.4 0.4 0.45
+upstairs|Antenna|0.72 0.75 0.8
+upstairs|Antenna Light|0.95 0.3 0.3
+upstairs|Wind-up Key|1 0.8 0.2
+woods|Ground|0.36 0.55 0.25
+woods|River Bed|0.45 0.4 0.3
+woods|River|0.3 0.58 0.78
+woods|Stepping Stone|0.55 0.56 0.55
+woods|Log Bridge|0.4 0.28 0.18
+woods|Raft|0.66 0.48 0.3
+woods|Flower|1.0 0.85 0.3
+woods|Fern|0.3 0.48 0.22
+woods|Trunk|0.4 0.28 0.18
+woods|Stump|0.3 0.2 0.13
+woods|Branch|0.3 0.2 0.13
+woods|High Branch|0.3 0.2 0.13
+woods|Treehouse Floor|0.66 0.48 0.3
+woods|Treehouse Post|0.66 0.48 0.3
+woods|Treehouse Rail|0.66 0.48 0.3
+woods|Treehouse Roof|0.75 0.3 0.25
+woods|Chime Top|0.66 0.48 0.3
+woods|Chime Tube|0.8 0.8 0.85
+woods|Lantern|1.0 0.8 0.4
+woods|Leaves|0.25 0.55 0.22
+woods|Tree Stump|0.3 0.2 0.13
+woods|Stump Top|0.66 0.48 0.3
+woods|Tall Rock|0.55 0.56 0.55
+woods|Fallen Log|0.4 0.28 0.18
+woods|Mossy Ledge|0.55 0.56 0.55
+woods|Moss|0.3 0.48 0.22
+woods|Stem|0.96 0.92 0.84
+woods|Cap|0.85 0.35 0.75
+woods|Glow Spots|0.6 1.0 0.9
+woods|Tree|0.4 0.28 0.18
+woods|Body|0.35 0.25 0.18
+woods|Face|0.85 0.7 0.55
+woods|Nose|0.05 0.05 0.05
+woods|Eye|0.05 0.05 0.05
+woods|Spine|0.22 0.15 0.1
+woods|Firefly|0.85 1.0 0.45
+pirate|Beach|0.95 0.85 0.6
+pirate|Sea Bed|0.86 0.74 0.5
+pirate|Shore|0.86 0.74 0.5
+pirate|Sea|0.12 0.58 0.75
+pirate|Dune|0.95 0.85 0.6
+pirate|Far Island|0.28 0.62 0.28
+pirate|Sea Rock|0.62 0.6 0.56
+pirate|Jetty Step|0.55 0.38 0.23
+pirate|Jetty Deck|0.55 0.38 0.23
+pirate|Jetty Post|0.45 0.28 0.17
+pirate|Gangplank|0.74 0.55 0.35
+pirate|Hull|0.45 0.28 0.17
+pirate|Main Deck|0.74 0.55 0.35
+pirate|Bow|0.45 0.28 0.17
+pirate|Bow Deck|0.74 0.55 0.35
+pirate|Bowsprit|0.55 0.38 0.23
+pirate|Cabin|0.78 0.16 0.16
+pirate|Quarter Deck|0.74 0.55 0.35
+pirate|Step|0.55 0.38 0.23
+pirate|Cabin Door|0.45 0.28 0.17
+pirate|Cabin Window|1.0 0.82 0.45
+pirate|Forecastle|0.78 0.16 0.16
+pirate|Fore Deck|0.74 0.55 0.35
+pirate|Crate|0.55 0.38 0.23
+pirate|Barrel|0.55 0.38 0.23
+pirate|Stern Rail|0.55 0.38 0.23
+pirate|Mast|0.55 0.38 0.23
+pirate|Lantern|1.0 0.82 0.45
+pirate|Lantern Post|0.1 0.1 0.12
+pirate|Cargo Lift|0.55 0.38 0.23
+pirate|Bell Post|0.55 0.38 0.23
+pirate|Bell Arm|0.55 0.38 0.23
+pirate|Ship's Bell|1 0.8 0.2
+pirate|Ship Rail|0.55 0.38 0.23
+pirate|Sail|0.96 0.92 0.82
+pirate|Yard|0.55 0.38 0.23
+pirate|Body|0.2 0.75 0.3
+pirate|Head|0.78 0.16 0.16
+pirate|Beak|1.0 0.75 0.2
+pirate|Tail|0.25 0.42 0.68
+pirate|Wing|0.25 0.42 0.68
+pirate|Eye|0.05 0.05 0.05
+pirate|Main Mast|0.55 0.38 0.23
+pirate|Crow's Nest|0.55 0.38 0.23
+pirate|Flag Pole|0.55 0.38 0.23
+pirate|Pirate Flag|0.1 0.1 0.12
+pirate|Flag Skull|0.94 0.92 0.84
+pirate|Flag Bone|0.94 0.92 0.84
+pirate|Wheel Stand|0.55 0.38 0.23
+pirate|Wheel Rim|0.55 0.38 0.23
+pirate|Wheel Spoke|0.45 0.28 0.17
+pirate|Whale Body|0.25 0.42 0.68
+pirate|Whale Belly|0.85 0.92 0.96
+pirate|Whale Eye|0.05 0.05 0.05
+pirate|Whale Tail|0.25 0.42 0.68
+pirate|Whale Tail Stem|0.25 0.42 0.68
+pirate|Blowhole|0.1 0.1 0.12
+pirate|Sandcastle Base|0.86 0.74 0.5
+pirate|Sandcastle Middle|0.86 0.74 0.5
+pirate|Sandcastle Tower|0.86 0.74 0.5
+pirate|Sandcastle Turret|0.86 0.74 0.5
+pirate|X Marks The Spot|0.78 0.16 0.16
+pirate|Rowing Boat|0.78 0.16 0.16
+pirate|Drum|0.78 0.16 0.16
+pirate|Drum Skin|0.96 0.92 0.82
+pirate|Palm Trunk|0.55 0.38 0.23
+pirate|Palm Frond|0.28 0.62 0.28
+pirate|Coconut|0.45 0.28 0.17
+pirate|Island|0.95 0.85 0.6
+pirate|Rock Step|0.62 0.6 0.56
+pirate|Skull|0.62 0.6 0.56
+pirate|Skull Eye|0.1 0.1 0.12
+pirate|Skull Glow|0.4 1.0 0.6
+pirate|Skull Nose|0.1 0.1 0.12
+pirate|Skull Tooth|0.94 0.92 0.84
+pirate|Fire Stone|0.62 0.6 0.56
+pirate|Flame|1.0 0.6 0.15
+pirate|Gull Body|1 1 1
+pirate|Gull Wing|0.85 0.88 0.92
+pirate|Puff|1 1 1
+pirate|Hat Brim|0.1 0.1 0.12
+pirate|Hat Top|0.1 0.1 0.12
+pirate|Hat Badge|0.94 0.92 0.84
+pirate|Leg|0.94 0.92 0.84
+pirate|Boot|0.1 0.1 0.12
+pirate|Arm|0.94 0.92 0.84
+pirate|Hips|0.94 0.92 0.84
+pirate|Spine|0.94 0.92 0.84
+pirate|Rib|0.94 0.92 0.84
+pirate|Sash|0.78 0.16 0.16
+pirate|Jaw|0.94 0.92 0.84
+pirate|Cutlass|0.82 0.85 0.9
+pirate|Shell|0.95 0.42 0.18
+pirate|Claw|0.95 0.42 0.18
+pirate|Eye Stalk|0.95 0.42 0.18
+pirate|Pupil|0.05 0.05 0.05
+pirate|Shark Body|0.45 0.52 0.6
+pirate|Shark Fin|0.45 0.52 0.6
+pirate|Shark Tail|0.45 0.52 0.6
+pirate|Chest Body|0.5 0.3 0.16
+pirate|Gold|1 0.8 0.2
+pirate|Chest Lid|0.5 0.3 0.16
+pirate|Chest Lock|1 0.8 0.2

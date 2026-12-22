@@ -4,8 +4,12 @@ hide|Kitchen/Handle
 fill|Kitchen/Wall Cupboards|kitchen_kitchen_wall_cupboards|7|3|3
 fill|Kitchen/Biscuit Tin|kitchen_kitchen_biscuit_tin|2|1.5|2
 fill|Kitchen/Flour Bag|kitchen_kitchen_flour_bag|1.6|3|1.4
+hide|Kitchen/Flour Label
 fill|Kitchen/Pan|kitchen_kitchen_pan|1.8|0.7|1.8
+fill|Kitchen/Pan Handle|kitchen_kitchen_pan_handle|0.2|0.15|1.2
+fill|Kitchen/Soup|kitchen_kitchen_soup|1.6|0.04|1.6
 fill|Kitchen/Kettle|kitchen_kitchen_kettle|1.8|1.6|1.8
+fill|Kitchen/Kettle Spout|kitchen_kitchen_kettle_spout|0.8|0.3|0.3
 fill|Kitchen/Mixer Base|kitchen_kitchen_mixer_base|1.4|1|1.6
 fill|Kitchen/Mixer Arm|kitchen_kitchen_mixer_arm|1|0.8|2.2
 fill|Kitchen/Mixer Bowl|kitchen_kitchen_mixer_bowl|1.6|0.9|1.6
@@ -15,8 +19,22 @@ fill|Kitchen/Chair Back|kitchen_kitchen_chair_back|2.2|3.4|0.2
 fill|Kitchen/Chair Legs|kitchen_kitchen_chair_legs|1.8|2.5|1.8
 fill|Kitchen/Cake|kitchen_kitchen_cake|2.2|1|2.2
 hide|Kitchen/Icing
+fill|Kitchen/Cereal Box|kitchen_kitchen_cereal_box|1.6|4|0.8
+hide|Kitchen/Cereal Sun
+fill|Kitchen/Jelly|kitchen_kitchen_jelly|1.6|0.9|1.6
+fill|Kitchen/Teapot|kitchen_kitchen_teapot|1.4|1|1.4
+fill|Kitchen/Teapot Lid|kitchen_kitchen_teapot_lid|0.7|0.35|0.7
 fill|Kitchen/Dresser Base|kitchen_kitchen_dresser_base|3|4|8
 fill|Kitchen/Dresser Top|kitchen_kitchen_dresser_top|1.4|6|8
 fill|Kitchen/Shelf|kitchen_kitchen_shelf|1.2|0.15|8
+fill|Kitchen/Plate|kitchen_kitchen_plate|1.4|0.08|1.4
+fill|Kitchen/Dresser Crown|kitchen_kitchen_dresser_crown|2|0.2|8.2
 fill|Kitchen/Pedal Bin|kitchen_kitchen_pedal_bin|2|2.5|2
+fill|Kitchen/Bin Lid|kitchen_kitchen_bin_lid|2.1|0.15|2.1
 fill|Kitchen/Kitchen Stool|kitchen_kitchen_kitchen_stool|1.8|3.8|1.8
+fill|Kitchen/Sink|kitchen_kitchen_sink|4|0.25|3
+fill|Kitchen/Tap|kitchen_kitchen_tap|0.3|1.6|0.3
+fill|Kitchen/Tap Spout|kitchen_kitchen_tap_spout|0.25|0.25|1.1
+fill|Kitchen/Tap Handle|kitchen_kitchen_tap_handle|0.6|0.15|0.15
+fill|Kitchen/Hob|kitchen_kitchen_hob|5|0.05|3.4
+fill|Kitchen/Window|kitchen_kitchen_window|8|4|0.1

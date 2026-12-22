@@ -334,6 +334,7 @@ public static class Kit
         }
         ring.gameObject.AddComponent<Spin>().degreesPerSecond = 90f;
         PointLight(beacon, new Vector3(0f, 1.5f, 0f), Gold, 6f, 2f, false);
+        if (Look.New) CustomDress.Shared(beacon); // the beacon is built after the level is dressed
         beacon.gameObject.SetActive(false);
         return beacon.gameObject;
     }

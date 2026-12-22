@@ -1,0 +1,38 @@
+whole|Ghost/Art|ghost
+whole|Grumpy Snowman/Art|snowman_grumpy
+whole|Green Yeti/Art|yeti
+whole|Busy Bee/Art|bee
+whole|Prickly Hedgehog/Art|hedgehog
+whole|Snappy Crab/Art|crab
+whole|Captain Crab/Art|captain_crab
+whole|Hungry Shark/Art|shark
+whole|Parrot|pirate_parrot
+whole|Cheeky Lion/Art|cheeky_lion
+whole|Clockwork Robot/Art|robot_clockwork
+whole|Wind-up Robot/Art|robot_windup
+whole|Wind-up Toaster/Art|toaster
+whole|Snappy Stapler/Art|stapler
+whole|Robot Vacuum/Art|vacuum
+whole|Moon Buggy/Art|moon_buggy
+whole|Cannon/Barrel|cannon_barrel
+fill|Cannon/Cannon Carriage|cannon_carriage|1.6|0.6|2.4
+fill|Cannon/Cannon Wheel|cannon_wheel|1.1|0.16|1.1
+fill|Cannon/Cannon Step|cannon_step|1.2|0.3|0.8
+whole|Crowd/Spectator|spectator_0,spectator_1,spectator_2,spectator_3
+group|Grumpy Clown/Art|clown
+whole|Art/Wheel|unicycle_wheel
+fill|Juggling Balls/Juggling Ball|juggling_ball|0.24|0.24|0.24
+whole|Art/Rolling|runaway_ball
+whole|Skeleton Pirate/Art|skeleton_pirate
+whole|Balloon/Balloon Art|balloon
+whole|Bubble Wand/Wand Ring|bubble_wand
+whole|Butterfly/Left Wing|butterfly_l
+whole|Butterfly/Right Wing|butterfly_r
+fill|Butterfly/Butterfly Body|butterfly_body|0.06|0.06|0.3
+whole|Wrapped Candy/Art|sweet_wrapped
+whole|Golden Candy/Art|sweet_golden
+whole|Lollipop Candy/Art|sweet_lollipop
+fill|Nest/Nest|nest|2.6|0.6|2.6
+hide|Nest/Twigs
+hide|Nest/Egg
+fill|Sparkles/Sparkle|sparkle|1|1|1

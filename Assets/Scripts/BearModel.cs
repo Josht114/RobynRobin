@@ -58,6 +58,7 @@ public class BearModel : CharacterModel
                 Make.Ball("Paw", new Vector3(0f, -0.29f, 0.04f), new Vector3(0.2f, 0.07f, 0.2f), Shade, pivot);
                 m.legs[i++] = pivot;
             }
+        if (Look.New) CustomDress.Bear(b, h, m.legs);
         return m;
     }
 

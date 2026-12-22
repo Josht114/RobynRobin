@@ -22,6 +22,7 @@ Shader "Hidden/RobinPost"
     float _Vignette;
     float _Exposure;
     float4 _Tint;
+    float _Shoulder; // brightness above this is eased towards white instead of being cut off
 
     half3 BoxSample(float2 uv, float delta)
     {
@@ -54,6 +55,14 @@ Shader "Hidden/RobinPost"
         c = lerp(half3(luma, luma, luma), c, _Saturation);
         c = max(0, (c - 0.5) * _Contrast + 0.5);
         c *= _Tint.rgb;
+        half top = max(c.r, max(c.g, c.b));
+        if (top > _Shoulder)
+        {
+            half room = 1 - _Shoulder;
+            half eased = _Shoulder + room * (1 - exp(-(top - _Shoulder) / (room * 1.1)));
+            c *= eased / top;                                                  // keeps the colour
+            c = lerp(c, half3(eased, eased, eased), saturate((top - 1.2) * 0.25)); // the very brightest still go white
+        }
         float2 d = i.uv - 0.5;
         c *= saturate(1 - dot(d, d) * _Vignette);
         return half4(c, src.a);

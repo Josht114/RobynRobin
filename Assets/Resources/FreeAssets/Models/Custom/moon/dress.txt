@@ -5,8 +5,24 @@ fill|Moon/Rock Lump|moon_moon_rock_lump|1.2|0.5|1
 fill|Floating Rock/Floating Rock|moon_floating_rock_floating_rock|2|0.6|2
 fill|Moon/Lander Base|moon_moon_lander_base|3.4|1.6|3.4
 fill|Moon/Lander Cabin|moon_moon_lander_cabin|2.4|1.8|2.4
+fill|Moon/Lander Foot|moon_moon_lander_foot|1|0.15|1
+fill|Moon/Lander Leg|moon_moon_lander_leg|0.15|2.8|0.15
+fill|Moon/Lander Window|moon_moon_lander_window|0.8|0.6|0.05
+fill|Moon/Hatch|moon_moon_hatch|1.2|0.12|1.2
+fill|Moon/Dish|moon_moon_dish|0.9|0.2|0.9
+fill|Moon/Flag|moon_moon_flag|1.7|1|0.05
+hide|Moon/Flag Robin
+fill|Moon/Flag Pole|moon_moon_flag_pole|0.16|4.5|0.16
 fill|Moon/Rocket Body|moon_moon_rocket_body|4|11|4
+fill|Moon/Rocket Fin|moon_moon_rocket_fin|0.25|2.8|1.6
+fill|Moon/Porthole|moon_moon_porthole|1.2|0.05|1.2
+fill|Moon/Nose Cone|moon_moon_nose_cone|3.8|0.5|3.8
+fill|Moon/Gantry Post|moon_moon_gantry_post|0.25|13|0.25
 fill|Moon/Gantry Platform|moon_moon_gantry_platform|3|0.25|2.2
 fill|Moon/Gantry Arm|moon_moon_gantry_arm|2.8|0.25|1.4
 fill|Moon/Launch Pad|moon_moon_launch_pad|10|0.6|10
 fill|Moon/Control Box|moon_moon_control_box|1.6|1.2|1.2
+fill|Moon/Launch Button|moon_moon_launch_button|0.9|0.25|0.9
+fill|Moon/Moon Jelly|moon_moon_moon_jelly|2.2|0.9|2.2
+fill|Moon/Earth|moon_moon_earth|28|28|28
+hide|Moon/Continent

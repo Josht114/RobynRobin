@@ -4,6 +4,7 @@ fill|Ship/Main Deck|pirate_ship_main_deck|24|0.2|8
 fill|Ship/Bow Deck|pirate_ship_bow_deck|5.65|0.2|5.65
 fill|Ship/Quarter Deck|pirate_ship_quarter_deck|6|0.2|8
 fill|Ship/Fore Deck|pirate_ship_fore_deck|5|0.2|8
+fill|Ship/Bowsprit|pirate_ship_bowsprit|7|0.4|0.6
 fill|Ship/Cabin|pirate_ship_cabin|6|2|8
 fill|Ship/Forecastle|pirate_ship_forecastle|5|1.4|8
 fill|Ship/Step|pirate_ship_step|1.2|1.5|2
@@ -11,18 +12,28 @@ fill|Ship/Ship Rail|pirate_ship_ship_rail|6|0.7|0.16
 fill|Ship/Stern Rail|pirate_ship_stern_rail|0.16|0.7|7.6
 fill|Ship/Mast|pirate_ship_mast|0.64|12.5|0.64
 fill|Ship/Sail|pirate_ship_sail|0.15|4.5|7.5
+fill|Ship/Yard|pirate_ship_yard|0.25|8.3|0.25
 fill|Ship/Cargo Lift|pirate_ship_cargo_lift|1.6|0.3|1.6
 fill|Ship/Cabin Door|pirate_ship_cabin_door|0.08|1.7|1.2
+fill|Ship/Cabin Window|pirate_ship_cabin_window|0.08|0.9|1.1
 fill|Ship/Ship's Bell|pirate_ship_ship_s_bell|0.6|0.7|0.6
+fill|Ship/Bell Post|pirate_ship_bell_post|0.15|1.8|0.15
+fill|Ship/Lantern|pirate_ship_lantern|0.45|0.45|0.45
 fill|Rigging/Main Mast|pirate_rigging_main_mast|0.9|8.8|0.9
 fill|Rigging/Mast Board|pirate_rigging_mast_board|2.2|0.3|1.2
 fill|Rigging/Mast Board Side|pirate_rigging_mast_board_side|1.2|0.3|2.2
 fill|Rigging/Top Board|pirate_rigging_top_board|1.6|0.3|1.6
 fill|Rigging/Crow's Nest|pirate_rigging_crow_s_nest|3.4|0.3|3.4
+fill|Rigging/Pirate Flag|pirate_rigging_pirate_flag|2.1|1.3|0.06
+hide|Rigging/Flag Skull
+hide|Rigging/Flag Bone
+fill|Rigging/Flag Pole|pirate_rigging_flag_pole|0.12|4|0.12
 fill|Ship's Wheel/Wheel Rim|pirate_ship_s_wheel_wheel_rim|1.3|0.12|1.3
 hide|Ship's Wheel/Wheel Spoke
 fill|Helm/Wheel Stand|pirate_helm_wheel_stand|0.35|1|0.5
 fill|Whale/Whale Body|pirate_whale_whale_body|6|2.4|3.4
+hide|Whale/Whale Tail
+hide|Whale/Whale Tail Stem
 hide|Whale/Whale Belly
 fill|Jetty/Jetty Deck|pirate_jetty_jetty_deck|2.4|0.2|9.6
 fill|Jetty/Jetty Step|pirate_jetty_jetty_step|2.4|0.28|1
@@ -34,6 +45,7 @@ fill|Drum|pirate_drum|2|0.8|2
 fill|Rowing Boat|pirate_rowing_boat|1.6|0.5|2.8
 fill|Palm Trunk|pirate_palm_trunk|0.56|7|0.56
 fill|Palm Frond|pirate_palm_frond|0.8|0.08|3
+fill|Coconut|pirate_coconut|0.34|0.34|0.34
 fill|Sandcastle Base|pirate_sandcastle_base|5.4|1.2|5.4
 fill|Sandcastle Middle|pirate_sandcastle_middle|3.4|1.2|3.4
 fill|Sandcastle Tower|pirate_sandcastle_tower|1.8|1.2|1.8
@@ -41,6 +53,12 @@ fill|Sandcastle Turret|pirate_sandcastle_turret|0.8|0.6|0.8
 fill|Island|pirate_island|13|1.1|13
 fill|Skull Island/Rock Step|pirate_skull_island_rock_step|1.9|2.4|1.9
 fill|Skull Island/Skull|pirate_skull_island_skull|5|5|4.4
+fill|Fire Stone|pirate_fire_stone|0.35|0.25|0.35
 fill|Edge/Sea Rock|pirate_edge_sea_rock|4|2.6|3
 fill|Chest Body|pirate_chest_body|1.6|0.8|1
 fill|Chest Lid|pirate_chest_lid|1.6|0.36|1
+fill|Chest Lock|pirate_chest_lock|0.24|0.28|0.08
+fill|Gold|pirate_gold|1.3|0.5|0.75
+fill|Gull Body|pirate_gull_body|0.3|0.26|0.9
+fill|Gull Wing|pirate_gull_wing|1.1|0.05|0.35
+fill|Puff|pirate_puff|6|3|4

@@ -16,6 +16,7 @@ fill|High Wire/Tightrope|circus_high_wire_tightrope|14.8|0.2|0.7
 fill|High Wire/Safety Net|circus_high_wire_safety_net|14|0.15|5
 fill|High Wire/Net Post|circus_high_wire_net_post|0.24|1.9|0.24
 fill|Trampoline Frame|circus_trampoline_frame|2.7|0.45|2.7
+fill|Trampoline Mat|circus_trampoline_mat|2.3|0.06|2.3
 fill|Trapeze/Trapeze Bar|circus_trapeze_trapeze_bar|2.2|0.25|1.4
 fill|Elephant/Elephant Body|circus_elephant_elephant_body|4.6|3.2|3
 fill|Elephant/Elephant Head|circus_elephant_elephant_head|2.2|2.2|2.2
@@ -27,6 +28,7 @@ hide|Elephant/Ear Inside
 fill|Elephant/Elephant Leg|circus_elephant_elephant_leg|1|1.6|1
 fill|Elephant/Saddle|circus_elephant_saddle|2.2|0.2|1.8
 fill|Elephant/Peanut Bucket|circus_elephant_peanut_bucket|1.1|0.8|1.1
+fill|Elephant/Peanut|circus_elephant_peanut|0.22|0.18|0.34
 fill|Carousel/Carousel Base|circus_carousel_carousel_base|8.4|0.4|8.4
 fill|Carousel/Carousel Column|circus_carousel_carousel_column|1.8|4.3|1.8
 fill|Carousel/Carousel Roof|circus_carousel_carousel_roof|8.4|0.3|8.4

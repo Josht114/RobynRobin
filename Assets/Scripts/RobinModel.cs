@@ -49,6 +49,7 @@ public class RobinModel : CharacterModel
             Make.Cyl("Leg", new Vector3(side * 0.09f, 0f, 0.02f), 0.025f, 0.2f, Leg, b, false);
             Make.Box("Foot", new Vector3(side * 0.09f, 0.01f, 0.08f), new Vector3(0.08f, 0.02f, 0.13f), Leg, b, false);
         }
+        if (Look.New) CustomDress.Robin(b, h, t, m.leftWing, m.rightWing);
         return m;
     }
 

@@ -72,11 +72,12 @@ public class Candy : MonoBehaviour
         }
         // Make it glow: the sweet itself shines, and a small coloured light pools on the ground around it.
         bool golden = style == Style.Golden;
+        bool detailed = Look.New; // the homemade sweets glow more gently, so you can see their stripes
         foreach (var r in art.GetComponentsInChildren<Renderer>())
         {
             r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
             Color c = r.sharedMaterial.color;
-            r.sharedMaterial = Make.Glow(c, c == Color.white ? 0.35f : (golden ? 1.2f : 0.85f));
+            r.sharedMaterial = Make.Glow(c, c == Color.white ? (detailed ? 0.15f : 0.35f) : detailed ? (golden ? 0.32f : 0.36f) : (golden ? 1.2f : 0.85f));
         }
         var lightGo = new GameObject("Glow");
         lightGo.transform.SetParent(go.transform, false);
@@ -84,7 +85,7 @@ public class Candy : MonoBehaviour
         candy.glow.type = LightType.Point;
         candy.glow.color = Color.Lerp(color, Color.white, 0.2f);
         candy.glow.range = golden ? 4f : 3.2f;
-        candy.glowIntensity = golden ? 2.6f : 2.0f;
+        candy.glowIntensity = (golden ? 2.6f : 2.0f) * (detailed ? (golden ? 0.42f : 0.55f) : 1f);
         candy.glow.intensity = candy.glowIntensity;
         candy.glow.shadows = LightShadows.None;
         return candy;

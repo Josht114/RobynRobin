@@ -46,10 +46,10 @@ public static class Scenery
                 area = Rect(-29f, -29f, 29f, 29f);
                 decos = new[]
                 {
-                    N("Nature/tree_oak", 9f, 2, true, 6f), N("Nature/tree_default", 8f, 2, true, 6f), N("Nature/plant_bushLarge", 2.5f, 3),
-                    N("Nature/plant_bush", 1.6f, 4), N("Nature/mushroom_redGroup", 0.7f, 4, false), N("Nature/rock_smallA", 0.8f, 3),
-                    N("Nature/stump_round", 1f, 2), N("Nature/log", 0.8f, 2), N("Nature/sign", 1.6f, 1), N("Nature/flower_redA", 1f, 6, false),
-                    N("Nature/flower_yellowA", 1f, 6, false), N("Nature/grass_large", 0.8f, 8, false),
+                    N("Custom/Garden/tree_a", 9f, 2, true, 6f), N("Custom/Garden/tree_b", 8f, 2, true, 6f), N("Custom/Garden/bush_a", 2f, 3),
+                    N("Custom/Garden/bush_b", 1.6f, 4), N("Custom/Garden/toadstools", 0.7f, 6, false), N("Custom/Garden/rocks", 0.9f, 3),
+                    N("Custom/Garden/stump", 0.9f, 2), N("Custom/Garden/log", 0.9f, 2), N("Custom/Garden/signpost", 1.7f, 1), N("Custom/Garden/clump_red", 0.85f, 6, false),
+                    N("Custom/Garden/clump_yellow", 0.75f, 6, false), N("Custom/Garden/grass_tuft", 0.7f, 16, false),
                 };
                 return true;
             case "woods":
@@ -225,7 +225,7 @@ public static class Scenery
         switch (id)
         {
             case "hub": return new[] { N("Pets/animal-bunny", 0.9f, 2, true, 8f), N("Pets/animal-chick", 0.6f, 2, true, 8f) };
-            case "garden": return new[] { N("Custom/garden_gnome", 1.4f, 3), N("Custom/bird_house", 3.2f, 2, true, 6f), N("Pets/animal-bunny", 0.9f, 2), N("Pets/animal-cat", 1f), N("Pets/animal-dog", 1.1f), N("Suburban/planter", 1.2f, 2), N("Platformer/mushrooms", 0.8f, 2, false) };
+            case "garden": return new[] { N("Custom/Garden/garden_gnome", 1.4f, 3), N("Custom/Garden/bird_house", 3.2f, 2, true, 6f), N("Custom/Garden/bunny", 0.9f, 2), N("Custom/Garden/cat", 1f), N("Custom/Garden/dog", 1.1f), N("Custom/Garden/planter", 1.2f, 2) };
             case "woods": return new[]
             {
                 N("Survival/tent", 3f, 1, true, 8f), N("Survival/campfire-pit", 1f, 1, true, 8f), N("Survival/tool-axe", 1.2f), N("Survival/bucket", 0.9f),
@@ -274,7 +274,7 @@ public static class Scenery
     static void Backdrop(LevelWorld w, Transform g)
     {
         if (w.level.id != "garden") return;
-        string[] houses = { "Suburban/building-type-a", "Suburban/building-type-c", "Suburban/building-type-f", "Suburban/building-type-k", "Suburban/building-type-o" };
+        string[] houses = { "Custom/Garden/house_a", "Custom/Garden/house_b" };
         for (int i = 0; i < 9; i++)
         {
             float ang = (i / 9f) * Mathf.PI * 2f + 0.3f;
@@ -283,7 +283,7 @@ public static class Scenery
             if (prop == null) return;
             float yaw = Quaternion.LookRotation(-at).eulerAngles.y;
             Props.FitStanding(prop, at + Vector3.down * 0.5f, yaw, 11f);
-            var tree = Props.Spawn("Suburban/tree-large", g);
+            var tree = Props.Spawn(i % 2 == 0 ? "Custom/Garden/tree_a" : "Custom/Garden/tree_b", g);
             if (tree != null) Props.FitStanding(tree, at * 0.87f + Quaternion.Euler(0f, 90f, 0f) * at.normalized * 6f + Vector3.down * 0.5f, yaw, 9f);
         }
     }
@@ -311,7 +311,12 @@ public static class Scenery
             var extents = new Vector3(half + 0.7f, height * 0.5f, half + 0.7f);
             if (Physics.CheckBox(centre, extents, Quaternion.identity, ~0, QueryTriggerInteraction.Collide)) continue;
 
-            if (deco.solid) Props.AddCollider(prop);
+            if (Props.HasMiddleTrunk(prop))
+            {
+                float tall = height / prop.transform.lossyScale.y; // the tree's height at its own size
+                Props.AddTrunk(prop, tall * 0.05f, tall * 0.45f);
+            }
+            else if (deco.solid) Props.AddCollider(prop);
             Physics.SyncTransforms();
             return true;
         }

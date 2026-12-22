@@ -11,19 +11,22 @@ using UnityEngine;
 /// land safely, that no candy is buried inside anything, that every switch, balloon and cannon works without errors,
 /// and that collecting everything then flying home finishes the level. It also saves a screenshot of each.
 /// Start it from Robin > Test Every Level (or by creating Temp/robin_sweep.trigger).
-/// Results go to Logs/levelsweep.txt and Logs/shots/.
+/// Results go to Logs/levelsweep.txt and Logs/shots/. Write a level id into the trigger file to test just that level
+/// (results in Logs/levelsweep_&lt;id&gt;.txt).
 /// </summary>
 [InitializeOnLoad]
 public class LevelSweepTest : MonoBehaviour
 {
     const string FlagKey = "RobinLevelSweep";
     const string TriggerFile = "Temp/robin_sweep.trigger";
+    const string OnlyKey = "RobinLevelSweepOnly";
 
     static LevelSweepTest()
     {
         EditorApplication.update += () =>
         {
             if (EditorApplication.isPlayingOrWillChangePlaymode || !File.Exists(TriggerFile)) return;
+            SessionState.SetString(OnlyKey, File.ReadAllText(TriggerFile).Trim());
             File.Delete(TriggerFile);
             Launch();
         };
@@ -96,6 +99,8 @@ public class LevelSweepTest : MonoBehaviour
     IEnumerator Start()
     {
         Progress("start");
+        string only = SessionState.GetString(OnlyKey, "");
+        SessionState.EraseString(OnlyKey);
         yield return null;
         Progress("after first frame");
         var playersSave = SaveGame.Take(); // put the player's own progress back afterwards
@@ -114,10 +119,11 @@ public class LevelSweepTest : MonoBehaviour
         Progress("hub landing done");
         yield return Shot("hub");
         Progress("hub shot done");
-        yield return Toys();
+        if (only == "") yield return Toys();
 
         foreach (var level in Levels.All)
         {
+            if (only != "" && level.id != only) continue;
             current = level.id;
             Progress("level " + level.id);
             report.AppendLine($"\n== {level.title} ==");
@@ -133,9 +139,12 @@ public class LevelSweepTest : MonoBehaviour
             Check("No errors in the level", errors.Count == errorsBefore, errors.Count == errorsBefore ? "none" : $"{errors.Count - errorsBefore} error(s), see below");
         }
 
-        current = "saving";
-        report.AppendLine("\n== Saving, continuing and pausing ==");
-        yield return SaveAndContinue();
+        if (only == "")
+        {
+            current = "saving";
+            report.AppendLine("\n== Saving, continuing and pausing ==");
+            yield return SaveAndContinue();
+        }
         current = "end";
         Game.GoToHub();
         yield return Wait(0.5f);
@@ -147,7 +156,7 @@ public class LevelSweepTest : MonoBehaviour
         var seen = new HashSet<string>();
         foreach (var e in errors) if (seen.Add(e)) text.AppendLine(e);
         Debug.Log(text.ToString().Split('\n')[0]);
-        File.WriteAllText("Logs/levelsweep.txt", text.ToString());
+        File.WriteAllText(only == "" ? "Logs/levelsweep.txt" : $"Logs/levelsweep_{only}.txt", text.ToString());
         SaveGame.Restore(playersSave);
         yield return Wait(1f);
         EditorApplication.isPlaying = false;

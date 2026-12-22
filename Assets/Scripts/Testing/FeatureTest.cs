@@ -13,7 +13,7 @@ using UnityEngine.InputSystem.LowLevel;
 /// Editor-only test that really runs and jumps round Pirate Cove, as the robin and as the bear, and tries its
 /// toys; then checks muting the music and working the pause menu with a pretend gamepad's stick and d-pad.
 /// Start it from Robin > Test Pirate Cove and Menus (or by creating Temp/robin_feature.trigger). Results: Logs/feature.txt.
-/// The trigger file can name just some parts to run: robin, bear, toys, bubbles, menus, shores ("refresh" only imports changed scripts).
+/// The trigger file can name just some parts to run: robin, bear, toys, bubbles, menus, shores, circus ("refresh" only imports changed scripts).
 /// </summary>
 [InitializeOnLoad]
 public class FeatureTest : MonoBehaviour
@@ -93,6 +93,16 @@ public class FeatureTest : MonoBehaviour
         bool muted = Music.Muted;
         Game.Begin(2);
         yield return Wait(0.3f);
+        if (Part("circus"))
+        {
+            RobinInput.Scripted = true;
+            for (who = 0; who < 2; who++)
+            {
+                report.AppendLine(who == 0 ? "\n== The Circus: the robin ==" : "\n== The Circus: the bear ==");
+                yield return Circus();
+            }
+            who = 0;
+        }
         Game.StartLevel(System.Array.Find(Levels.All, l => l.id == "pirate"));
         yield return Wait(1.5f);
 
@@ -171,6 +181,221 @@ public class FeatureTest : MonoBehaviour
         yield return Go("Out of the sea onto the jetty", new Vector3(2.6f, -0.4f, -3f), S(0f, -3f, 0.55f));
     }
 
+    // ---------- the circus ----------
+
+    /// <summary>Start a level and steer by the compass rather than by the camera.</summary>
+    IEnumerator Enter(string id)
+    {
+        Release();
+        Game.StartLevel(System.Array.Find(Levels.All, l => l.id == id));
+        yield return Wait(1.5f);
+        var compass = new GameObject("Compass").transform;
+        Game.World.robin.cameraTransform = compass;
+        Game.World.bearView.enabled = false;
+        Game.World.bear.cameraTransform = compass;
+    }
+
+    IEnumerator Circus()
+    {
+        yield return Enter("circus");
+        PathsAreClear();
+        foreach (var b in FindObjectsByType<Patroller>()) b.gameObject.SetActive(false);
+        if (who == 1) Game.World.robin.Teleport(new Vector3(-6f, 0.1f, -21.5f)); // out of the bear's way
+
+        yield return Go("Up the mast to the high wire", new Vector3(-12f, 0.1f, 17.8f),
+            S(-12f, 15.5f, 1.3f), S(-13.5f, 14f, 2.6f), S(-12f, 12.5f, 3.9f), S(-10.5f, 14f, 5.2f), S(-12f, 15.5f, 6.5f), S(-13.5f, 14f, 7.8f), S(-12f, 12.5f, 9.1f), S(-9.8f, 13.2f, 10.4f));
+        yield return Walk("Along the high wire", new Vector3(-8.6f, 10.6f, 14f), new Vector2(7f, 14f), 10.4f);
+        Vector3 nest = Game.World.nestCenter;
+        P.Teleport(new Vector3(6.6f, 10.6f, 14f));
+        yield return Wait(0.3f);
+        yield return Hop(new Spot { xz = new Vector2(nest.x, nest.z), top = nest.y });
+        Vector3 at = P.transform.position;
+        Check("Off the wire into the nest", P.IsGrounded && Vector3.Distance(at, nest) < 1.4f, $"at {at}, nest at {nest}");
+
+        // Fall off the wire on to the net, and jump on to it from the floor.
+        float top = 0f;
+        P.Teleport(new Vector3(3f, 10.4f, 15.2f));
+        yield return Until(() => P.transform.position.y < 2.4f, 4f);
+        yield return Steer(new Vector2(3f, 14f), 2f, v => top = v);
+        Check("The safety net bounces you back up to its sweet", top > 5f && !CandyNear(new Vector3(3f, 5.4f, 14f)), $"bounced to {top:0.0} m, sweet still there {CandyNear(new Vector3(3f, 5.4f, 14f))}");
+        P.Teleport(new Vector3(-3f, 0.1f, 9.6f));
+        yield return Wait(0.4f);
+        RobinInput.ScriptPressJump(who);
+        yield return Steer(new Vector2(-3f, 13.6f), 2.5f, v => top = v);
+        Check("On to the net from the floor", top > 5f, $"got up to {top:0.0} m");
+
+        yield return Go("Up the ringmaster's podium", new Vector3(0f, 0.1f, 4.6f), S(0f, 2f, 1.2f), S(0f, 1.25f, 2.4f), S(0f, 0.2f, 3.6f));
+        yield return Go("Up the audience stands", new Vector3(0f, 0.1f, 17.4f), S(0f, 19.1f, 0.8f), S(0f, 20.6f, 1.6f), S(0f, 22f, 2.4f));
+        yield return Go("Crate to the popcorn cart's roof", new Vector3(4f, 0.1f, -20f), S(5.9f, -21.4f, 1.4f), S(8f, -21f, 2.9f));
+
+        yield return Elephant();
+        yield return CarouselRide();
+        yield return TrapezeRide();
+
+        // The human cannonball.
+        var cannon = FindFirstObjectByType<Cannon>();
+        P.Teleport(cannon.transform.position + Vector3.down * 0.5f);
+        yield return Wait(cannon.flightTime + 1.6f);
+        Vector3 star = new Vector3(-17f, 5.9f, -10f);
+        Check("The cannon fires you to the star podium's golden sweet", P.IsGrounded && P.transform.position.y > 4.8f && !CandyNear(star), $"landed at {P.transform.position}, sweet still there {CandyNear(star)}");
+
+        // The high striker.
+        var puck = FindFirstObjectByType<HighStriker>();
+        P.Teleport(new Vector3(-9f, 0.6f, -17.3f));
+        float high = 0f;
+        for (float t = 0; t < 1.5f; t += Time.deltaTime) { high = Mathf.Max(high, puck.transform.position.y); yield return null; }
+        Check("The high striker rings its bell", high > 7.4f, $"puck went up to {high:0.0} m");
+    }
+
+    /// <summary>Touch the peanuts, then really run round, climb the elephant and ride the fountain before it stops.</summary>
+    IEnumerator Elephant()
+    {
+        Vector3 low = new Vector3(-13.9f, 7.5f, 2f), golden = new Vector3(-13.9f, 11.4f, 2f);
+        yield return Walk("Run into the peanuts", new Vector3(-10.5f, 0.1f, -2.4f), new Vector2(-12.6f, -2.6f), 0f, 2f);
+        var jet = FindFirstObjectByType<WaterJet>();
+        bool on = jet.On;
+        float began = Time.time;
+        for (float t = 0; t < 3f; t += Time.deltaTime)
+        {
+            Vector2 d = new Vector2(-19.2f, -4f) - new Vector2(P.transform.position.x, P.transform.position.z);
+            if (d.magnitude < 0.3f) break;
+            RobinInput.ScriptMove[who] = d.normalized;
+            yield return null;
+        }
+        Release();
+        bool climbed = true;
+        string where = "";
+        foreach (var s in new[] { S(-19.2f, -1.4f, 1.4f), S(-16.7f, -1.2f, 2.8f), S(-17f, 2f, 4.25f) })
+        {
+            yield return Hop(s);
+            if (At(s, out where)) continue;
+            climbed = false;
+            break;
+        }
+        Check("Up the tubs on to the elephant", climbed, climbed ? "3 jumps landed" : where);
+        RobinInput.ScriptPressJump(who);
+        float top = 0f;
+        yield return Steer(new Vector2(-13.9f, 2f), 4f, v => top = v);
+        Check("The peanuts start the elephant's fountain", on, $"on {on}, still on {Time.time - began:0.0} s later: {jet.On}");
+        Check("The fountain carries you to both its sweets", !CandyNear(low) && !CandyNear(golden), $"rose to {top:0.0} m; low one left {CandyNear(low)}, golden left {CandyNear(golden)}");
+        yield return Until(() => !jet.On, 17f);
+        yield return Wait(1.5f);
+        yield return Go("Along the elephant's back to its head", new Vector3(-17f, 4.4f, 2f), S(-14.4f, 2f, 4.4f));
+    }
+
+    IEnumerator CarouselRide()
+    {
+        Vector3 centre = new Vector3(13f, 0f, -15f);
+        Transform horse = null;
+        foreach (var m in FindObjectsByType<MovingPlatform>()) if (m.orbitRadius > 0f) { horse = m.transform; break; }
+        int before = FindObjectsByType<Candy>().Length;
+
+        // From the edge of the base, up on to the horse as it comes by.
+        Vector3 Out() { var o = horse.position - centre; o.y = 0f; return o.normalized; }
+        P.Teleport(centre + Quaternion.Euler(0f, 12f, 0f) * Out() * 3.95f + Vector3.up * 0.5f);
+        yield return Wait(0.3f);
+        yield return HopTo(() => new Vector2(horse.position.x, horse.position.z), () => horse.position.y + 0.35f);
+        bool On() => P.IsGrounded && Vector2.Distance(new Vector2(P.transform.position.x, P.transform.position.z), new Vector2(horse.position.x, horse.position.z)) < 0.9f && P.transform.position.y > 1.4f;
+        bool mounted = On();
+        Check("Hop on to a carousel horse", mounted, $"at {P.transform.position}, horse at {horse.position}");
+        P.Teleport(horse.position + Vector3.up * 0.6f);
+        yield return Wait(17f);
+        int got = before - FindObjectsByType<Candy>().Length;
+        Check("One lap on the horse collects the carousel's sweets", On() && got >= 3, $"still riding {On()}, {got} sweets, at {P.transform.position}, horse at {horse.position}");
+
+        yield return BounceTo("Trampoline to the carousel roof", new Vector3(7f, 1f, -15.5f), () => new Vector2(10f, -15.2f), () => 5f);
+        yield return Walk("Across the carousel roof to its golden sweet", new Vector3(10f, 5.2f, -15f), new Vector2(13f, -15f), 5f);
+        Check("The roof's golden sweet is collected", !CandyNear(centre + Vector3.up * 5.9f), $"still there {CandyNear(centre + Vector3.up * 5.9f)}");
+    }
+
+    IEnumerator TrapezeRide()
+    {
+        var bar = GameObject.Find("Trapeze").transform;
+        yield return Until(() => Mathf.Abs(bar.position.z + 5f) < 0.6f, 11f);
+        yield return Until(() => bar.position.z > -4f, 6f);
+        yield return BounceTo("Trampoline to the trapeze", new Vector3(14f, 1f, -2f), () => new Vector2(bar.position.x, bar.position.z), () => bar.position.y + 0.125f);
+        Vector3 bounce = new Vector3(14f, 4.2f, -2f), middle = new Vector3(17f, 4.35f, -1f), golden = new Vector3(17f, 5.7f, 7.2f);
+        P.Teleport(bar.position + Vector3.up * 0.4f);
+        yield return Until(() => bar.position.z < -5.7f, 11f);
+        yield return Until(() => bar.position.z > 3.6f, 11f);
+        bool rode = P.IsGrounded && P.transform.position.y > 3.4f && Mathf.Abs(P.transform.position.z - bar.position.z) < 1f;
+        yield return Hop(S(17f, 7f, 4.8f));
+        bool landed = At(S(17f, 7f, 4.8f), out string where);
+        Check("The trapeze swings you to the acrobats' stand", rode && landed, $"rode {rode}, landed {landed}: {where}");
+        Check("Trampoline, trapeze and stand sweets are collected", !CandyNear(bounce) && !CandyNear(middle) && !CandyNear(golden), $"left: trampoline {CandyNear(bounce)}, trapeze {CandyNear(middle)}, golden {CandyNear(golden)}");
+    }
+
+    /// <summary>Baddies and rides shouldn't pass through anything solid (props are scattered round the tent).</summary>
+    void PathsAreClear()
+    {
+        string Block(Collider[] hits, Transform self)
+        {
+            foreach (var h in hits)
+                if (h.GetComponentInParent<PlayerController>() == null && !h.transform.IsChildOf(self)) return h.name;
+            return null;
+        }
+        foreach (var b in FindObjectsByType<Patroller>())
+        {
+            var c = b.GetComponent<CapsuleCollider>();
+            string hit = null;
+            for (int i = 0; i <= 40 && hit == null; i++)
+            {
+                Vector3 p = Vector3.Lerp(b.pointA, b.pointB, i / 40f);
+                hit = Block(Physics.OverlapCapsule(p + Vector3.up * (c.radius + 0.1f), p + Vector3.up * Mathf.Max(c.radius + 0.1f, c.height - c.radius), c.radius, ~0, QueryTriggerInteraction.Ignore), b.transform);
+            }
+            Check(b.name + " has a clear path", hit == null, hit == null ? "clear" : "goes through " + hit);
+        }
+        var bar = GameObject.Find("Trapeze").transform;
+        string inWay = null;
+        for (int i = 0; i <= 40 && inWay == null; i++)
+            inWay = Block(Physics.OverlapBox(new Vector3(17f, 4.4f, Mathf.Lerp(-6f, 4f, i / 40f)), new Vector3(1f, 0.7f, 0.6f), Quaternion.identity, ~0, QueryTriggerInteraction.Ignore), bar);
+        Check("The trapeze has a clear path", inWay == null, inWay == null ? "clear" : "goes through " + inWay);
+    }
+
+    /// <summary>Drift towards a spot for a while, noting the highest point.</summary>
+    IEnumerator Steer(Vector2 xz, float seconds, System.Action<float> peak)
+    {
+        float top = -100f;
+        for (float t = 0; t < seconds; t += Time.deltaTime)
+        {
+            Vector3 p = P.transform.position;
+            top = Mathf.Max(top, p.y);
+            Vector2 to = xz - new Vector2(p.x, p.z);
+            RobinInput.ScriptMove[who] = to.normalized * Mathf.Clamp01(to.magnitude / 1.2f);
+            yield return null;
+        }
+        Release();
+        peak(top);
+    }
+
+    /// <summary>Drop on to a trampoline, and once higher than the target steer across and land on it.</summary>
+    IEnumerator BounceTo(string name, Vector3 pad, System.Func<Vector2> xz, System.Func<float> top)
+    {
+        Release();
+        P.Teleport(pad);
+        float peak = 0f;
+        bool over = false;
+        for (float t = 0; t < 4f; t += Time.deltaTime)
+        {
+            Vector3 p = P.transform.position;
+            peak = Mathf.Max(peak, p.y);
+            if (p.y > top() + 0.1f) over = true;
+            Vector2 to = xz() - new Vector2(p.x, p.z);
+            RobinInput.ScriptMove[who] = over ? to.normalized * Mathf.Clamp01(to.magnitude / 1.2f) : Vector2.zero;
+            if (over && P.IsGrounded) break;
+            yield return null;
+        }
+        for (float t = 0; t < 0.4f; t += Time.deltaTime)
+        {
+            Vector2 to = xz() - new Vector2(P.transform.position.x, P.transform.position.z);
+            RobinInput.ScriptMove[who] = to.magnitude > 0.2f ? to.normalized * 0.4f : Vector2.zero;
+            yield return null;
+        }
+        Release();
+        bool ok = At(new Spot { xz = xz(), top = top() }, out string where);
+        Check(name, ok, $"bounced to {peak:0.0} m, {where}");
+    }
+
     struct Spot { public Vector2 xz; public float top; }
     static Spot S(float x, float z, float top) => new Spot { xz = new Vector2(x, z), top = top };
 
@@ -224,7 +449,10 @@ public class FeatureTest : MonoBehaviour
     }
 
     /// <summary>Jump and steer to a spot; the robin flaps too if the jump alone falls short.</summary>
-    IEnumerator Hop(Spot s, float timeout = 4f)
+    IEnumerator Hop(Spot s, float timeout = 4f) => HopTo(() => s.xz, () => s.top, timeout);
+
+    /// <summary>The same, on to something that may be moving.</summary>
+    IEnumerator HopTo(System.Func<Vector2> xz, System.Func<float> height, float timeout = 4f)
     {
         RobinInput.ScriptPressJump(who);
         bool flapped = who == 1, left = false;
@@ -232,12 +460,13 @@ public class FeatureTest : MonoBehaviour
         for (float t = 0; t < timeout; t += Time.deltaTime)
         {
             Vector3 p = P.transform.position;
-            Vector2 to = s.xz - new Vector2(p.x, p.z);
+            float top = height();
+            Vector2 to = xz() - new Vector2(p.x, p.z);
             RobinInput.ScriptMove[who] = to.normalized * Mathf.Clamp01(to.magnitude / 1.2f);
             bool falling = p.y < lastY - 0.001f;
             lastY = p.y;
             if (!P.IsGrounded) left = true;
-            if (!flapped && falling && p.y < s.top + 0.5f && (to.magnitude > 0.5f || p.y < s.top))
+            if (!flapped && falling && p.y < top + 0.5f && (to.magnitude > 0.5f || p.y < top))
             {
                 RobinInput.ScriptPressJump(who);
                 flapped = true;
@@ -248,7 +477,7 @@ public class FeatureTest : MonoBehaviour
         // Settle: walk to the middle, and give a landing that's still sliding or bouncing time to finish.
         for (float t = 0; t < 0.5f; t += Time.deltaTime)
         {
-            Vector2 to = s.xz - new Vector2(P.transform.position.x, P.transform.position.z);
+            Vector2 to = xz() - new Vector2(P.transform.position.x, P.transform.position.z);
             RobinInput.ScriptMove[who] = to.magnitude > 0.2f ? to.normalized * Mathf.Clamp01(to.magnitude / 1.2f) * 0.6f : Vector2.zero;
             yield return null;
         }

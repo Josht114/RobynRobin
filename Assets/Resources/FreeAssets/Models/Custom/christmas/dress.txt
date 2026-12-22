@@ -1,7 +1,22 @@
 fill|Christmas Tree/Tree Tier|christmas_christmas_tree_tree_tier|10|1.5|10
+fill|Christmas Tree/Snow On Branches|christmas_christmas_tree_snow_on_branches|9.9|0.04|9.9
+fill|Christmas Tree/Bauble|christmas_christmas_tree_bauble|0.35|0.35|0.35
+fill|Star/Star Point|christmas_star_star_point|0.9|0.9|0.2
 fill|Cottage/Cottage|christmas_cottage_cottage|6|3.5|5
 fill|Cottage/Roof|christmas_cottage_roof|5.6|0.3|4.08
+fill|Cottage/Gable|christmas_cottage_gable|2.4|2.4|4.9
 fill|Cottage/Chimney|christmas_cottage_chimney|0.8|2|0.8
+fill|Cottage/Chimney Snow|christmas_cottage_chimney_snow|0.9|0.06|0.9
+fill|Cottage/Door|christmas_cottage_door|0.05|2.2|1.1
+fill|Cottage/Window|christmas_cottage_window|0.05|1|1.1
+fill|Cottage/Wreath|christmas_cottage_wreath|0.1|0.45|0.45
+fill|Cottage/Bow|christmas_cottage_bow|0.5|0.18|0.3
+fill|Village/Bow|christmas_village_bow|0.5|0.2|0.3
+fill|Springy Lid/Bow|christmas_springy_lid_bow|1.06|0.42|0.71
 fill|Village/Lamp Post|christmas_village_lamp_post|0.24|3.5|0.24
+fill|Village/Lamp|christmas_village_lamp|0.45|0.5|0.45
 fill|Village/Flying Sleigh|christmas_village_flying_sleigh|2|0.4|2.4
+hide|Flying Sleigh/Sleigh Back
+fill|Flying Sleigh/Runner|christmas_flying_sleigh_runner|0.1|0.12|2.76
 fill|Village/Jingle Bell|christmas_village_jingle_bell|1|1.1|1
+fill|Village/Bell Post|christmas_village_bell_post|0.3|3|0.3

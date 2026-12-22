@@ -2,10 +2,28 @@ fill|Shop/Giant Pot|florist_shop_giant_pot|4.4|2|4.4
 hide|Shop/Pot Rim
 fill|Shop/Crate|florist_shop_crate|1.4|1.1|1.4
 fill|Shop/Sunflower Head|florist_shop_sunflower_head|2.2|0.3|2.2
+hide|Shop/Petal
+fill|Shop/Stem|florist_shop_stem|0.22|0.22|1.77
+fill|Shop/Leaf|florist_shop_leaf|0.9|0.1|0.45
+fill|Shop/Flowers|florist_shop_flowers|0.6|0.4|0.6
+fill|Shop/Flower Stem|florist_shop_flower_stem|0.06|0.6|0.06
 fill|Shop/Flower Stand|florist_shop_flower_stand|0.9|0.9|12
 fill|Hanging Basket/Basket|florist_hanging_basket_basket|1.8|0.5|1.8
+fill|Hanging Basket/Trailing Flowers|florist_hanging_basket_trailing_flowers|1.9|0.7|1.9
 fill|Shop/Counter|florist_shop_counter|12|3|2
+fill|Shop/Counter Top|florist_shop_counter_top|12.2|0.06|2.2
 fill|Shop/Stool|florist_shop_stool|1.4|1.6|1.4
 fill|Shop/Vase|florist_shop_vase|0.9|2.5|0.9
+fill|Shop/Rose|florist_shop_rose|0.35|0.35|0.35
 fill|Shop/Watering Can|florist_shop_watering_can|2.4|2|2.4
+fill|Shop/Can Handle|florist_shop_can_handle|0.2|0.2|2
+fill|Shop/Can Spout|florist_shop_can_spout|1.8|0.25|0.25
 fill|Shop/Bucket|florist_shop_bucket|1.4|1|1.4
+fill|Shop/Till|florist_shop_till|1.6|1|1.2
+fill|Shop/Till Display|florist_shop_till_display|1|0.3|0.05
+fill|Shop/Shop Bell|florist_shop_shop_bell|0.5|0.5|0.5
+fill|Shop/Tulip Cup|florist_shop_tulip_cup|1.8|0.7|1.8
+hide|Shop/Tulip Petal
+fill|Shop/Tulip Stem|florist_shop_tulip_stem|0.4|0.9|0.4
+fill|Shop/Shop Window|florist_shop_shop_window|10|6|0.1
+fill|Shop/Shop Door|florist_shop_shop_door|3|6|0.1

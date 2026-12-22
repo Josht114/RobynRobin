@@ -30,11 +30,12 @@ public static class Look
     {
         if (!New) return;
         Physics.SyncTransforms();
-        Texture(w);
         SwapTrees(w);
         SwapPresents(w);
         GardenDress.Apply(w);
         CustomDress.Apply(w);
+        Texture(w);
+        PlainDress.Apply(w);
         Physics.SyncTransforms();
         Scenery.Add(w);
     }
@@ -67,7 +68,7 @@ public static class Look
         "Mast Board", "Mast Board Side", "Top Board", "Crow's Nest", "Cargo Lift", "Barrel", "Chest Body", "Chest Lid",
     };
 
-    static readonly HashSet<string> CircusWoodNames = new HashSet<string> { "Wire Platform", "Climbing Board", "Climbing Board Side", "Stand Row" };
+    static readonly HashSet<string> CircusWoodNames = new HashSet<string> { "Wire Platform" };
 
     static Surface? Pick(string level, Renderer r)
     {
@@ -112,6 +113,7 @@ public static class Look
         foreach (var r in w.root.GetComponentsInChildren<MeshRenderer>(true))
         {
             var m = r.sharedMaterial;
+            if (!r.enabled || PlainDress.Handles(w.level.id, r)) continue;
             if (m == null || m.renderQueue > 2500 || m.IsKeywordEnabled("_EMISSION")) continue;
             var mf = r.GetComponent<MeshFilter>();
             if (mf == null || mf.sharedMesh == null) continue;
@@ -153,7 +155,7 @@ public static class Look
     // ---------- model swaps ----------
 
     static readonly string[] WoodsTrees = { "Nature/tree_oak", "Nature/tree_default", "Nature/tree_fat", "Nature/tree_detailed", "Nature/tree_tall" };
-    static readonly string[] GardenTrees = { "Nature/tree_oak", "Nature/tree_default", "Nature/tree_detailed" };
+    static readonly string[] GardenTrees = { "Custom/Garden/tree_a", "Custom/Garden/tree_b" };
     static readonly string[] SnowTrees = { "Holiday/tree-snow-a", "Holiday/tree-snow-b", "Holiday/tree-snow-c" };
     static readonly HashSet<string> CrownNames = new HashSet<string> { "Leaves", "Pine", "Pine Snow" };
 
@@ -193,6 +195,8 @@ public static class Look
             var prop = Props.Spawn(models[rng.Next(models.Length)], parent);
             if (prop == null) return;
             Props.FitStanding(prop, basePos, (float)rng.NextDouble() * 360f, top - basePos.y);
+            // The Garden's own trees have their middle at the trunk, so the trunk you bump into is the one you see.
+            if (Props.HasMiddleTrunk(prop)) prop.transform.position = basePos;
             trunk.enabled = false;
             foreach (var r in crown) r.enabled = false;
         }
@@ -235,7 +239,12 @@ public static class Props
     public static GameObject Spawn(string path, Transform parent)
     {
         if (!cache.TryGetValue(path, out var prefab))
-            cache[path] = prefab = Resources.Load<GameObject>("FreeAssets/Models/" + path);
+        {
+            // The homemade, textured replacement if there is one, or else the original free model.
+            prefab = path.StartsWith("Custom/") ? null : Resources.Load<GameObject>("FreeAssets/Models/Custom/Props/" + Slug(path));
+            if (prefab == null) prefab = Resources.Load<GameObject>("FreeAssets/Models/" + path);
+            cache[path] = prefab;
+        }
         if (prefab == null)
         {
             Debug.LogWarning("Missing free model: " + path);
@@ -248,8 +257,54 @@ public static class Props
         {
             r.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.On;
             r.receiveShadows = true;
+            UseGardenMaterials(r);
         }
+        if (IsTree(path) && (path.StartsWith("Custom/") || prefab.name == Slug(path))) { middleTrunks.RemoveWhere(t => t == null); middleTrunks.Add(go); }
         return go;
+    }
+
+    /// <summary>"Nature/tree_oak" is replaced by Custom/Props/nature_tree_oak.</summary>
+    static string Slug(string path)
+    {
+        var s = path.ToLowerInvariant().ToCharArray();
+        for (int i = 0; i < s.Length; i++) if (!((s[i] >= 'a' && s[i] <= 'z') || (s[i] >= '0' && s[i] <= '9'))) s[i] = '_';
+        return new string(s);
+    }
+
+    static readonly HashSet<GameObject> middleTrunks = new HashSet<GameObject>();
+    static bool IsTree(string path)
+    {
+        string name = path.Substring(path.LastIndexOf('/') + 1);
+        return name.StartsWith("tree");
+    }
+
+    /// <summary>Homemade trees stand with their trunk exactly at their own middle.</summary>
+    public static bool HasMiddleTrunk(GameObject go) => middleTrunks.Contains(go);
+
+    static readonly Dictionary<string, Material> garden = new Dictionary<string, Material>();
+
+    /// <summary>One of The Garden's textured materials (their names start with G_), or null.</summary>
+    public static Material GardenMaterial(string name)
+    {
+        if (!garden.TryGetValue(name, out var m) || m == null)
+            garden[name] = m = Resources.Load<Material>("FreeAssets/Materials/Garden/" + name);
+        return m;
+    }
+
+    /// <summary>The Garden's models only name their materials; swap in the real, textured ones.</summary>
+    public static void UseGardenMaterials(Renderer r)
+    {
+        var ms = r.sharedMaterials;
+        bool changed = false;
+        for (int i = 0; i < ms.Length; i++)
+        {
+            if (ms[i] == null || !ms[i].name.StartsWith("G_")) continue;
+            var m = GardenMaterial(ms[i].name);
+            if (m == null) { Debug.LogWarning("Missing garden material: " + ms[i].name); continue; }
+            ms[i] = m;
+            changed = true;
+        }
+        if (changed) r.sharedMaterials = ms;
     }
 
     /// <summary>The model's bounds when it sits at the origin, unrotated and at its own size.</summary>
@@ -289,6 +344,15 @@ public static class Props
         t.localRotation = Quaternion.identity;
         t.localScale = k;
         t.localPosition = new Vector3(-b.center.x * k.x, -b.center.y * k.y, -b.center.z * k.z);
+    }
+
+    /// <summary>Just the trunk is solid, for trees whose middle is at the trunk: you can walk under the leaves.</summary>
+    public static void AddTrunk(GameObject go, float radius, float height)
+    {
+        var c = go.AddComponent<CapsuleCollider>();
+        c.radius = radius;
+        c.height = height;
+        c.center = Vector3.up * (height * 0.5f);
     }
 
     /// <summary>A box collider round the model, so you can bump into it and stand on it.</summary>

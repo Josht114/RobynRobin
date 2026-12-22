@@ -58,7 +58,13 @@ public class RobinGame : MonoBehaviour
 
     void Load(LevelInfo level, bool twoPlayers, LevelInfo returningFrom = null)
     {
-        if (world != null) Destroy(world.root.gameObject);
+        if (world != null)
+        {
+            // Off at once: Destroy waits until the frame ends, and scenery would settle on the old level's floor.
+            world.root.gameObject.SetActive(false);
+            Destroy(world.root.gameObject);
+            Physics.SyncTransforms();
+        }
         RobinInput.TwoPlayer = twoPlayers;
         world = Kit.Build(transform, level, twoPlayers, returningFrom);
         Sfx.Init(world.camera.gameObject);

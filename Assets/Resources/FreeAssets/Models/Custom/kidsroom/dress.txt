@@ -1,6 +1,9 @@
 fill|Bedroom/Toy Block|kidsroom_bedroom_toy_block|1.4|1.4|1.4
 fill|Bedroom/Castle Wall|kidsroom_bedroom_castle_wall|6|3|1.2
 fill|Bedroom/Castle Tower|kidsroom_bedroom_castle_tower|2.8|4.6|2.8
+fill|Bedroom/Castle Gate|kidsroom_bedroom_castle_gate|1.6|2|0.05
+fill|Bedroom/Flag Pole|kidsroom_bedroom_flag_pole|0.1|2|0.1
+fill|Bedroom/Flag|kidsroom_bedroom_flag|0.9|0.5|0.04
 fill|Bedroom/Bunk Post|kidsroom_bedroom_bunk_post|0.35|7.2|0.35
 fill|Bedroom/Bottom Bunk|kidsroom_bedroom_bottom_bunk|4|1.2|8
 fill|Bedroom/Top Bunk|kidsroom_bedroom_top_bunk|4|0.4|8
@@ -10,8 +13,32 @@ fill|Bedroom/Pillow|kidsroom_bedroom_pillow|2.4|0.5|1.2
 fill|Bedroom/Ladder Rung|kidsroom_bedroom_ladder_rung|1.4|0.2|0.8
 fill|Bedroom/Shelf|kidsroom_bedroom_shelf|1.6|0.2|6
 fill|Toy Train/Engine|kidsroom_toy_train_engine|2|1.3|1.6
+fill|Toy Train/Cab|kidsroom_toy_train_cab|0.9|1|1.5
+fill|Toy Train/Chimney|kidsroom_toy_train_chimney|0.5|0.7|0.5
 fill|Toy Train/Carriage|kidsroom_toy_train_carriage|2.4|1|1.6
 fill|Toy Train/Carriage 2|kidsroom_toy_train_carriage_2|2.4|1|1.6
+fill|Toy Train/Wheel|kidsroom_toy_train_wheel|0.5|0.12|0.5
+fill|Bedroom/Whistle Button|kidsroom_bedroom_whistle_button|1|0.25|1
 fill|Bedroom/Jack Box|kidsroom_bedroom_jack_box|1.8|1.6|1.8
+fill|Jack/Jack Head|kidsroom_jack_jack_head|1|0.7|1
+fill|Jack/Jack Nose|kidsroom_jack_jack_nose|0.25|0.25|0.25
+fill|Jack/Jack Hat|kidsroom_jack_jack_hat|0.7|0.5|0.7
+fill|Spinning Top/Top Body|kidsroom_spinning_top_top_body|2|1.2|2
+hide|Spinning Top/Top Stripe
+hide|Spinning Top/Top Point
+fill|Spinning Top/Top Handle|kidsroom_spinning_top_top_handle|0.24|0.8|0.24
 fill|Bedroom/Toy Box|kidsroom_bedroom_toy_box|4|2.2|2.6
+fill|Bedroom/Toy Box Lid|kidsroom_bedroom_toy_box_lid|4|1.8|0.2
+fill|Bedroom/Teddy Ear|kidsroom_bedroom_teddy_ear|0.5|0.5|0.5
+fill|Bedroom/Ball|kidsroom_bedroom_ball|0.8|0.8|0.8
+fill|Bedroom/Toy Car|kidsroom_bedroom_toy_car|0.6|0.5|1
+fill|Bedroom/Horse Body|kidsroom_bedroom_horse_body|2.6|1.1|1.1
+hide|Bedroom/Rocker
+hide|Bedroom/Horse Legs
+hide|Bedroom/Horse Back
+hide|Bedroom/Saddle
+hide|Bedroom/Horse Neck
+hide|Bedroom/Horse Head
+hide|Bedroom/Mane
 fill|Bedroom/Bedside Table|kidsroom_bedroom_bedside_table|2|2.4|2
+fill|Bedroom/Window|kidsroom_bedroom_window|6|4|0.1

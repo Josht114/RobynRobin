@@ -1,9 +1,24 @@
 fill|Stands and Slide/Seat|pool_stands_and_slide_seat|0.6|0.16|0.7
 fill|Stands and Slide/Slide Tower|pool_stands_and_slide_slide_tower|4|7.5|4
+hide|Stands and Slide/Tower Stripe
+fill|Stands and Slide/Waterslide|pool_stands_and_slide_waterslide|1.6|0.3|12.44
+hide|Stands and Slide/Slide Side
 fill|Diving/Diving Board|pool_diving_diving_board|3.5|0.15|0.9
 fill|Diving/Step|pool_diving_step|2|3.2|1
 fill|Poolside/Swim Ring|pool_poolside_swim_ring|2|0.3|2
+hide|Swim Ring/Ring Hole
+hide|Poolside/Ring Hole
 fill|Poolside/Lilo|pool_poolside_lilo|1.4|0.3|3
 fill|Poolside/Sun Lounger|pool_poolside_sun_lounger|1.2|0.6|3
 fill|Poolside/Umbrella|pool_poolside_umbrella|2.6|0.15|2.6
 fill|Poolside/Plant Pot|pool_poolside_plant_pot|1.2|1|1.2
+fill|Poolside/Plant|pool_poolside_plant|1.4|1.8|1.4
+fill|Beach Ball|pool_beach_ball|0.7|0.7|0.7
+hide|Beach Ball/Stripe
+fill|Pool Hall/Scoreboard|pool_pool_hall_scoreboard|6|2.5|0.2
+hide|Pool Hall/Scoreboard Lights
+fill|Pool Fountain/Fountain Nozzle|pool_pool_fountain_fountain_nozzle|0.6|0.4|0.6
+fill|Pool Fountain/Big Button|pool_pool_fountain_big_button|1|0.25|1
+fill|Pool Fountain/Button Base|pool_pool_fountain_button_base|1.4|0.2|1.4
+fill|Poolside/Chair Leg|pool_poolside_chair_leg|0.12|2.8|0.12
+fill|Poolside/Lifeguard Seat|pool_poolside_lifeguard_seat|1.2|0.2|1.2

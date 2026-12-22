@@ -45,14 +45,17 @@ public static class GardenDress
                     if (Fill(g, "Leaf Lift", "garden_leaf_lift")) Hide(g, "Leaf Vein");
                     break;
                 case "Garden Hose":
-                    // The red tap handle stays: it turns when you switch the water on.
                     if (Place("garden_hose", g)) Hide(g, "Tap Post", "Tap Spout", "Hose Reel", "Hose", "Nozzle");
+                    Fill(g, "Tap Handle", "garden_tap_handle");   // still turns when you switch the water on
                     break;
                 case "Wheelbarrow":
                     if (Place("garden_wheelbarrow", g)) Hide(g, "Tray", "Wheel", "Handle");
                     break;
                 case "Fence":
                     if (Place("garden_fence", g)) Hide(g, "Picket", "Rail");
+                    break;
+                case "Flowers":
+                    PlantFlowers(g);
                     break;
                 case "Crates":
                     foreach (Transform c in Children(g)) Fill(c, "garden_crate");
@@ -65,6 +68,53 @@ public static class GardenDress
                     }
                     break;
             }
+        }
+    }
+
+    // The level's six flower colours, and the petals that go with them.
+    static readonly (Color color, string petals)[] Petals =
+    {
+        (new Color(1f, 0.35f, 0.45f), "G_Pink"), (new Color(1f, 0.85f, 0.25f), "G_Yellow"), (new Color(0.75f, 0.50f, 1f), "G_Lilac"),
+        (new Color(1f, 1f, 1f), "G_PetalWhite"), (new Color(1f, 0.55f, 0.20f), "G_Orange"), (new Color(0.45f, 0.65f, 1f), "G_Blue"),
+    };
+    static readonly string[] Kinds = { "flower_daisy", "flower_poppy", "flower_tulip" };
+
+    /// <summary>Every simple flower on the lawn becomes a daisy, poppy or tulip of the same height and colour.</summary>
+    static void PlantFlowers(Transform g)
+    {
+        int n = 0;
+        Renderer stem = null;
+        foreach (Transform c in Children(g))
+        {
+            var r = c.GetComponent<Renderer>();
+            if (r == null) continue;
+            if (c.name == "Stem") { stem = r; continue; }
+            if (c.name != "Bloom") { if (stem == null) r.enabled = false; continue; }
+            if (stem == null) continue;
+
+            var foot = new Vector3(stem.bounds.center.x, stem.bounds.min.y, stem.bounds.center.z);
+            var flower = Props.Spawn(Dir + Kinds[n % Kinds.Length], g);
+            if (flower == null) return;
+            Props.FitStanding(flower, foot, n * 137.5f, c.position.y - foot.y + 0.08f);
+
+            Color want = r.sharedMaterial.color;
+            string petals = Petals[0].petals;
+            float best = float.MaxValue;
+            foreach (var p in Petals)
+            {
+                Vector4 d = p.color - want;
+                if (d.sqrMagnitude < best) { best = d.sqrMagnitude; petals = p.petals; }
+            }
+            var m = Props.GardenMaterial(petals);
+            foreach (var fr in flower.GetComponentsInChildren<Renderer>())
+            {
+                var ms = fr.sharedMaterials;
+                for (int i = 0; i < ms.Length; i++) if (m != null && ms[i] != null && ms[i].name == "G_Pink") ms[i] = m;
+                fr.sharedMaterials = ms;
+            }
+            stem.enabled = r.enabled = false;
+            stem = null;
+            n++;
         }
     }
 

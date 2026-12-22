@@ -162,7 +162,158 @@ public class PhotoShoot : MonoBehaviour
     int width = 1280, height = 720;
 
     void OnEnable() => Application.logMessageReceived += OnLog;
-    void OnDisable() => Application.logMessageReceived -= OnLog;
+    void OnDisable()
+    {
+        Application.logMessageReceived -= OnLog;
+        if (wasNew.HasValue) Look.New = wasNew.Value; // stopped early: put the player's own choice of look back
+    }
+
+    // ---------- "check" (or "check pirate moon"): one contact sheet per level, with close-ups. "speed": both looks timed ----------
+
+    bool? wasNew;
+    const int TileW = 800, TileH = 450, Columns = 3;
+    readonly List<Color32[]> tiles = new List<Color32[]>();
+
+    static List<LevelInfo> Asked(string[] words)
+    {
+        var list = new List<LevelInfo>();
+        if (words.Length == 1 || System.Array.IndexOf(words, "hub") > 0) list.Add(Levels.Hub);
+        foreach (var l in Levels.All) if (words.Length == 1 || System.Array.IndexOf(words, l.id) > 0) list.Add(l);
+        return list;
+    }
+
+    static void Open(LevelInfo l)
+    {
+        if (l.isHub) RobinGame.Instance.GoToHub(); else RobinGame.Instance.StartLevel(l);
+    }
+
+    IEnumerator Check(string[] words)
+    {
+        Directory.CreateDirectory("Logs/check");
+        Look.New = true;
+        RobinGame.Instance.Begin(2); // so the polar bear is there too
+        yield return Wait(0.3f);
+        foreach (var level in Asked(words))
+        {
+            string name = level.isHub ? "hub" : level.id;
+            log.Clear();
+            Open(level);
+            yield return Wait(1.2f);
+            tiles.Clear();
+            var world = RobinGame.Instance.World;
+            var cam = world.camera;
+            var v = ScreenViews(name, world);
+            Tile(cam);
+            for (int i = 0; i + 1 < v.Length; i += 2)
+            {
+                yield return null;
+                cam.transform.position = v[i];
+                cam.transform.LookAt(v[i + 1]);
+                Tile(cam);
+            }
+            Save($"Logs/check/{name}.png");
+
+            // Close-ups from the front: the players, then each enemy and one of each sort of sweet and toy.
+            tiles.Clear();
+            var seen = new HashSet<string>();
+            var subjects = new List<Transform> { world.robin.transform };
+            if (world.bear != null) subjects.Add(world.bear.transform);
+            foreach (var t in world.root.GetComponentsInChildren<Transform>())
+                if ((t.name == "Art" || t.name == "Balloon Art" || t.name == "Wand Ring" || t.name == "Cannon" || t.name == "Nest" || t.name == "Parrot" || t.name == "Butterfly" || t.name == "Spectator")
+                    && t.GetComponent<Renderer>() == null && seen.Add(t.name == "Art" ? t.parent.name : t.name)) subjects.Add(t);
+            foreach (var t in subjects)
+            {
+                yield return null;
+                if (t == null) continue;
+                Bounds b = default;
+                bool any = false;
+                foreach (var r in t.GetComponentsInChildren<Renderer>())
+                    if (r.enabled) { if (any) b.Encapsulate(r.bounds); else { b = r.bounds; any = true; } }
+                if (!any) continue;
+                Vector3 ahead = Quaternion.Euler(0f, t.eulerAngles.y + (t.name == "Spectator" ? 180f : 0f) - 28f, 0f) * Vector3.forward;
+                cam.transform.position = b.center + (ahead + Vector3.up * 0.25f).normalized * Mathf.Max(0.7f, b.extents.magnitude * 2.1f);
+                cam.transform.LookAt(b.center);
+                Tile(cam);
+            }
+            Save($"Logs/check/{name}_close.png");
+            File.WriteAllLines($"Logs/check/{name}.txt", log.Count == 0 ? new[] { "No warnings or errors." } : log.ToArray());
+        }
+    }
+
+    IEnumerator Speed()
+    {
+        Directory.CreateDirectory("Logs/check");
+        int sync = QualitySettings.vSyncCount, cap = Application.targetFrameRate;
+        QualitySettings.vSyncCount = 0;
+        Application.targetFrameRate = -1;
+        var lines = new List<string> { "level: Classic ms, triangles, draw calls | New ms, triangles, draw calls | New build seconds" };
+        foreach (var level in Asked(new[] { "speed" }))
+        {
+            string line = (level.isHub ? "hub" : level.id) + ":";
+            float took = 0f;
+            foreach (bool look in new[] { false, true })
+            {
+                Look.New = look;
+                float before = Time.realtimeSinceStartup;
+                Open(level);
+                took = Time.realtimeSinceStartup - before;
+                yield return Wait(0.7f);
+                var cam = RobinGame.Instance.World.camera;
+                float total = 0f;
+                const int Frames = 40;
+                var rt = new RenderTexture(1920, 1080, 24, RenderTextureFormat.DefaultHDR) { antiAliasing = 4 };
+                cam.targetTexture = rt;
+                var one = new Texture2D(1, 1);
+                for (int i = 0; i < Frames; i++)
+                {
+                    float start = Time.realtimeSinceStartup;
+                    cam.Render();
+                    RenderTexture.active = rt;
+                    one.ReadPixels(new Rect(0, 0, 1, 1), 0, 0); // waits until the graphics card has finished
+                    RenderTexture.active = null;
+                    total += Time.realtimeSinceStartup - start;
+                    if (i % 10 == 9) yield return null;
+                }
+                line += $" {total / Frames * 1000f:0.0} ms, {UnityStats.triangles}, {UnityStats.drawCalls} |";
+                cam.targetTexture = null;
+                Destroy(one);
+                rt.Release();
+                Destroy(rt);
+            }
+            lines.Add(line + $" {took:0.0} s");
+        }
+        QualitySettings.vSyncCount = sync;
+        Application.targetFrameRate = cap;
+        File.WriteAllLines("Logs/check/speed.txt", lines);
+    }
+
+    void Tile(Camera cam)
+    {
+        var rt = new RenderTexture(TileW, TileH, 24, RenderTextureFormat.DefaultHDR) { antiAliasing = 4 };
+        cam.targetTexture = rt;
+        cam.Render();
+        cam.targetTexture = null;
+        var ldr = RenderTexture.GetTemporary(TileW, TileH, 0, RenderTextureFormat.ARGB32);
+        Graphics.Blit(rt, ldr);
+        RenderTexture.active = ldr;
+        var tex = new Texture2D(TileW, TileH, TextureFormat.RGB24, false);
+        tex.ReadPixels(new Rect(0, 0, TileW, TileH), 0, 0);
+        RenderTexture.active = null;
+        tiles.Add(tex.GetPixels32());
+        RenderTexture.ReleaseTemporary(ldr);
+        Destroy(tex);
+        rt.Release();
+        Destroy(rt);
+    }
+
+    void Save(string path)
+    {
+        int rows = (tiles.Count + Columns - 1) / Columns;
+        var sheet = new Texture2D(TileW * Columns, TileH * Mathf.Max(1, rows), TextureFormat.RGB24, false);
+        for (int i = 0; i < tiles.Count; i++) sheet.SetPixels32(i % Columns * TileW, (rows - 1 - i / Columns) * TileH, TileW, TileH, tiles[i]);
+        File.WriteAllBytes(path, sheet.EncodeToPNG());
+        Destroy(sheet);
+    }
     void OnLog(string message, string stack, LogType type)
     {
         if (type != LogType.Log) log.Add($"{type}: {message.Split('\n')[0]}");
@@ -189,6 +340,18 @@ public class PhotoShoot : MonoBehaviour
             yield return Wait(0.5f);
             Dump("hub", game.World.root);
             SaveGame.Restore(playersSave);
+            EditorApplication.isPlaying = false;
+            yield break;
+        }
+        if (id.StartsWith("check") || id.StartsWith("speed"))
+        {
+            wasNew = Look.New;
+            yield return id.StartsWith("check") ? Check(id.Split(' ')) : Speed();
+            Look.New = wasNew.Value;
+            wasNew = null;
+            File.WriteAllText("Logs/check/done.txt", System.DateTime.Now.ToString());
+            SaveGame.Restore(playersSave);
+            yield return Wait(0.3f);
             EditorApplication.isPlaying = false;
             yield break;
         }
